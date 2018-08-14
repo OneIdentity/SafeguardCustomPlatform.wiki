@@ -1,4 +1,4 @@
-# @bdahneke todo
+The following table list the various scripting commands with a short description of what they do.
 
 Command | Description
 --------- | -------------------
