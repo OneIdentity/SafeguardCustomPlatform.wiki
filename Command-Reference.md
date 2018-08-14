@@ -1,4 +1,4 @@
-The following table list the various scripting commands with a short description of what they do.
+The following table list the various scripting commands with a short description and an example usage.
 
 Command | Description
 --------- | -------------------
