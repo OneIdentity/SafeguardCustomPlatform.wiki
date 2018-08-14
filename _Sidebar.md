@@ -1,2 +1,1 @@
-* [Comment](Command-Reference)
-* [For](For)
+* [Command-Reference](Command-Reference)
