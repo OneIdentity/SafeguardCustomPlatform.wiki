@@ -18,7 +18,7 @@ LogExpressionResult | Whether to log, default true. The log file gives details o
       "Then": {
          "Do": [
          {
-             "Return": { "Value": false }
+             "Return": { "Value": true }
           }
        ]
     },
