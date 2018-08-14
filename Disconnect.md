@@ -9,7 +9,6 @@ OnError | The block to be executed if there was an error during the disconnect |
 
 **Example:**
 
-_(Note: The counting variable, 'counter', must exist prior to the for loop. In this example, 'counter' it is being created by the SetItem)_
 ```
 {
     "Disconnect": {
