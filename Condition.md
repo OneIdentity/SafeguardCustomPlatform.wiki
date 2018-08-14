@@ -13,22 +13,22 @@ LogExpressionResult | Whether to log, default true. The log file gives details o
 
 ```
 {
-   "Condition": {
-      "If": "Regex.IsMatch(LoginCheckBuffer, @\"(Password change required)|(Password expired)\")",
-      "Then": {
-         "Do": [
-         {
-             "Return": { "Value": true }
-          }
-       ]
+  "Condition": {
+    "If": "Regex.IsMatch(LoginCheckBuffer, @\"(Password change required)|(Password expired)\")",
+    "Then": {
+      "Do": [
+        {
+          "Return": { "Value": true }
+        }
+      ]
     },
     "Else": {
-       "Do": [
-          {
-               "Return": { "Value": false }
-          }
-       ]
-     }
-   }
+      "Do": [
+        {
+          "Return": { "Value": false }
+        }
+      ]
+    }
+  }
 }
 ```
