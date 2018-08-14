@@ -6,4 +6,5 @@ Command | Description
 [ComparePasswordHash](ComparePasswordHash) | Compare a password hash obtained from a remote system with a hash generated from a password locally.
 [Condition](Condition) | Runs logic based on evaluation of an expression.
 [Connect](Connect) | Connect to a remote host.
+[Disconnect](Disconnect) | Disconnect from a remote host.
 [For](For) | Create a for loop.
