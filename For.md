@@ -1,4 +1,3 @@
-# For
 Create a for loop.
 
 **Parameters**
