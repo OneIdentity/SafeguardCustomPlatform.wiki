@@ -2,8 +2,8 @@
 
 Command | Description
 --------- | -------------------
-[Comment](Comment) | Comment Description here
-[ComparePasswordHash](ComparePasswordHash) | ComparePasswordHash Description here
-[Condition](Condition) | Condition Description here
-[Connect](Connect) | Description here
-[For](For) | Description here
+[Comment](Comment) | A comment placeholder in the script
+[ComparePasswordHash](ComparePasswordHash) | Compare a password hash obtained from a remote system with a hash generated from a password locally.
+[Condition](Condition) | Runs logic based on evaluation of an expression.
+[Connect](Connect) | Connect to a remote host.
+[For](For) | Create a for loop.
