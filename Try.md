@@ -1,0 +1,38 @@
+A try block is used to encapsulate commands. If any command throws within that try block, it will be handled by the corresponding catch. The finally block allows contained commands to execute regardless of any throws in the try block.
+
+**Parameters**
+
+Parameter Name | Description | Required
+------------ | ------------- | ----
+Do | The Do block encapsulates the commands we want in the Try block. | Yes
+Catch | Contains the commands that will be executed if anything in the Do block throws. | No
+Finally | Contains the commands that will be executed regardless of any throws. | No
+
+**Example:**
+
+```
+{
+  "Try": {
+    "Do": [
+      {
+        "Function": {
+          "Name": "TestThrow",
+          "ResultVariable": "TestThrowResult"
+        }
+      }
+    ],
+    "Catch": [
+      {
+        "Comment": {
+          "Text": "TestThrow threw!"
+        }
+      }
+    ],
+    "Finally": [
+      {
+        "Return": { "Value": false }
+      }
+    ]
+  }
+}
+```
