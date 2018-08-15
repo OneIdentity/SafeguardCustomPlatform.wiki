@@ -21,5 +21,5 @@ Command | Description
 [Throw](Throw) | The throw command logs the associated message and bubbles execution up to a try catch finally block. If the exception is not handled within the script, the code invoking the operation handles it and the operation is considered to have failed. 
 [Try](Try) | A try block is used to encapsulate commands. If any command throws within that try block, it will be handled by the corresponding catch. The finally block allows contained commands to execute regardless of any throws in the try block. 
 [Wait](Wait) | Pause execution of the script for the indicated number of seconds. 
-[WriteDiscoveredAccount](WriteDiscoveredAccount) | TBD 
-[WriteResponseObject](WriteResponseObject) | TBD 
+[WriteDiscoveredAccount](WriteDiscoveredAccount) | A mechanism for the script to return account discovery information to the client. 
+[WriteResponseObject](WriteResponseObject) | A mechanism for the script to return arbitrary data to the client. 
