@@ -1,0 +1,27 @@
+Splits the string contents of a variable or a string into substrings based on the delimiter characters supplied.
+
+**Parameters**
+
+Parameter Name | Description | Required
+------------ | ------------- | ----
+DelimiterChars | A character array that indicates the delimiter(s) | No
+Source | The string or variable containing a string to be split | Yes
+ResultVariableName | The name of the variable to receive the results | Yes
+
+**Example:**
+
+```
+{
+  "Split": {
+    "DelimiterChars": [ "." ],
+    "Source": "%Address%",
+    "ResultVariableName": "SplitAddress"
+  }
+},
+{
+  "SetItem": {
+    "Name": "AddressByteThree",
+    "Value": "%{SplitAddress[3]}%"
+  }
+}
+```
