@@ -23,6 +23,7 @@ WorkstationId | Workstation ID of the platform | No
 UseSsl | Use SSL encryption or not | No
 SkipServerCertValidation | Skip Server Certification Validation or not | No
 
+_This command populates a global variable ConnectErrorMessage on failure._
 
 **Example:**
 
