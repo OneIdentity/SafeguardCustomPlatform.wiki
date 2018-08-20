@@ -7,6 +7,7 @@ Command | Description
 [Condition](Condition) | Runs logic based on evaluation of an expression.
 [Connect](Connect) | Connect to a remote host.
 [Disconnect](Disconnect) | Disconnect from a remote host.
+[Eval](Eval) | Evaluate/Execute an in-line expression.
 [For](For) | Create a for loop.
 [ForEach](ForEach) | Executes a block of commands on each element in a collection of items.
 [Function](Function) | Execute a function. 
