@@ -29,7 +29,7 @@ _The case blocks are evaluated in order and the first one whose CaseValue matche
         "CaseValue": "error: minimum password length is",
         "Do": [
           {
-            "Throw": { "Value": "password is to short" }
+            "Throw": { "Value": "password is too short" }
           }
         ]
       },
@@ -37,7 +37,7 @@ _The case blocks are evaluated in order and the first one whose CaseValue matche
         "CaseValue": "error: maximum password length is",
         "Do": [
           {
-            "Throw": { "Value": "password is to long" }
+            "Throw": { "Value": "password is too long" }
           }
         ]
       }
