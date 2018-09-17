@@ -47,8 +47,7 @@ IsSecret | If true, causes the ResultVariable created to be flagged as secret so
         }
     ],
     "Do": [
-        {
-        }
+            { "Comment": { "Text": "Your code here" }}
     ]
 }
 ```
