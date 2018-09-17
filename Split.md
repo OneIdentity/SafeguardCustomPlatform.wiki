@@ -7,6 +7,7 @@ Parameter Name | Description | Required
 DelimiterChars | A character array that indicates the delimiter(s) | No
 Source | The string or variable containing a string to be split | Yes
 ResultVariableName | The name of the variable to receive the results | Yes
+IsSecret| Use this to suppress logging if the variable might contain sensative data. Defaults to false. | No
 
 **Example:**
 
