@@ -8,6 +8,9 @@ Do | The Do block encapsulates the commands we want in the Try block. | Yes
 Catch | Contains the commands that will be executed if anything in the Do block throws. | No
 Finally | Contains the commands that will be executed regardless of any throws. | No
 
+
+_Variable Exception will exist when you are in your catch block. Its value will be either the value of throw or it will be a sting if initiated from a component._
+
 **Example:**
 
 ```
@@ -23,9 +26,10 @@ Finally | Contains the commands that will be executed regardless of any throws. 
     ],
     "Catch": [
       {
-        "Comment": {
-          "Text": "TestThrow threw!"
-        }
+        "Comment": { "Text": "TestThrow threw!" }
+      },
+      {
+	"Log" : { "Text":  "Exception: %Exception%" }
       }
     ],
     "Finally": [
