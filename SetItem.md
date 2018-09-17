@@ -6,7 +6,7 @@ Parameter Name | Description | Required
 ------------ | ------------- | ----
 Name | The string used to identify the variable | Yes
 Value | The value of assign to the variable | No
-LogResult | A bool to indicate whether the details of this command should be logged. Default true. Use this to suppress logging if the variable might contain sensative data. | No
+IsSecret| Use this to suppress logging if the variable might contain sensative data. Defaults to false. | No
 
 
 **Example:**
