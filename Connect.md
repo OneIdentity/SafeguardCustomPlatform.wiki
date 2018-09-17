@@ -5,8 +5,6 @@ Connect to a remote host.
 Parameter Name | Description | Required
 ------------ | ------------- | ----
 ConnectionObjectName | The string that identifies the connection | Yes
-OnError | The block to be executed if there was an error making the connection | No
-OnDisconnect | The block to be executed if the connection is dropped unexpectedly | No
 Type | The type of connection required; e.g. Ssh, Tn3270, Telnet | Yes
 NetworkAddress | The network address of the target host | No
 Port | Port number | No
@@ -23,10 +21,7 @@ WorkstationId | Workstation ID of the platform | No
 UseSsl | Use SSL encryption or not | No
 SkipServerCertValidation | Skip Server Certification Validation or not | No
 
-_This command populates a global variable ConnectErrorMessage on failure._
-
 **Example:**
-
 ```
 {
     "Connect": {
@@ -40,14 +35,7 @@ _This command populates a global variable ConnectErrorMessage on failure._
         "UserKey": "%LoginKey::$%",
         "CheckHostKey": "%CheckHostKey%",
         "Hostkey": "%HostKey::$%",
-        "Timeout": "%Timeout%",
-        "OnError": {
-          "Do": [
-           {
-              "Throw": { "Value": "SSH Connection Error: %ConnectErrorMessage%" }
-           }
-        ]
-     }
+        "Timeout": "%Timeout%"
    }
 }
 ```
