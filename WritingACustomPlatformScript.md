@@ -24,25 +24,27 @@ Within the script, each operation defines what information it expects by definin
    * Email
    * Required – Whether this parameter is required (optional, default true.)
    * DefaultValue – if this parameter is not supplied use the indicated value. (Only usable for parameters that are not required)
+
 Safeguard invokes these operations with the needed data passed in as parameters. There are currently 36 reserved parameter names to facilitate communication between safeguard and the custom platform engine. Those applicable to Ssh scripts are listed in the table below. These reserved parameters have fixed data types. The data types for these reserved parameters are validated as part script validation during upload. The intent of these fixed parameter names and types is to allow scripts to communicate what data they need in a way that safeguard can understand. Each of these have a specific meaning to safeguard. For example. If a script uses the parameter named FuncUserName as a parameter to an operation, it is saying, give me the user name for the service account on the remote host.
 The following is a table containing the reserved parameter names applicable to Ssh scripting:
-Name	Type	Notes
-AccountPassword	Secret	The password of the account being manipulated
-AccountUserName	String	The account user for the account being manipulated
-Address	String	The address of the remote host 
-AssetName	String	The name of the asset, or remote host, which holds the account(s). This is largely used in messages to report status or errors.
-CheckHostKey	Boolean	Whether to validate the host key
-DelegationPrefix	String	The delegation prefix to use for privilege elevation, for example, sudo
-DiscoveryRules	Array	The filters for the DiscoverAccounts operation that limit which accounts are returned.
-EnablePassword	Secret	The enable password sent to the Pix os
-FuncPassword	Secret	The password for the service account
-FuncUserName	String	The user name for the service account
-HostKey	String	Expected public Ssh key of the remote host used. 
-NewPassword	Secret	The new password to be given to the account specified in AccountUserName for the ChangePassword operation
-Port	Integer	The port of the remote host
-Timeout	Integer	The timeout value used when establishing a connection to the remote host
-UserKey	Secret	Can be used in place of a FuncPassword. Ssh private key of the user account
 
+Name | Type | Notes
+------------ | ------------- | ---------------
+AccountPassword	| Secret | The password of the account being manipulated
+AccountUserName	| String | The account user for the account being manipulated
+Address	| String | The address of the remote host 
+AssetName | String | The name of the asset, or remote host, which holds the account(s). This is largely used in messages to report status or errors.
+CheckHostKey | Boolean | Whether to validate the host key
+DelegationPrefix | String | The delegation prefix to use for privilege elevation, for example, sudo
+DiscoveryRules | Array | The filters for the DiscoverAccounts operation that limit which accounts are returned.
+EnablePassword | Secret | The enable password sent to the Pix os
+FuncPassword | Secret | The password for the service account
+FuncUserName | String | The user name for the service account
+HostKey | String | Expected public Ssh key of the remote host used. 
+NewPassword | Secret | The new password to be given to the account specified in AccountUserName for the ChangePassword operation
+Port | Integer | The port of the remote host
+Timeout | Integer | The timeout value used when establishing a connection to the remote host
+UserKey | Secret | Can be used in place of a FuncPassword. Ssh private key of the user account
 
 The script will need to communicate status and results. For example, let’s take the DiscoverAccounts operation.  This could take a while, the script may want to report back progress. This is accomplished by using the status command (see example script). The script will need to supply data on the accounts that it has discovered. This can be done with the WriteDiscoveredAccount command. WriteDiscoveredAccount and WriteResponseObject are commands that store data that can then be retrieved by the calling entity. Lastly, the script will need to indicate whether it succeeded of failed in its execution of the designated operation. The script does this with the return value supplied by the operation. A return of true indicates that the operation succeeded. Anything else is deemed a failure.
 
