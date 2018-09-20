@@ -23,8 +23,8 @@ Within the script, each operation defines what information it expects by definin
    * Object
    * Secret
    * Email
-   * Required – Whether this parameter is required (optional, default true.)
-   * DefaultValue – if this parameter is not supplied use the indicated value. (Only usable for parameters that are not required)
+* Required – Whether this parameter is required (optional, default true.)
+* DefaultValue – if this parameter is not supplied use the indicated value. (Only usable for parameters that are not required)
 
 Safeguard invokes these operations with the needed data passed in as parameters. There are currently 36 reserved parameter names to facilitate communication between safeguard and the custom platform engine. Those applicable to Ssh scripts are listed in the table below. These reserved parameters have fixed data types. The data types for these reserved parameters are validated as part script validation during upload. The intent of these fixed parameter names and types is to allow scripts to communicate what data they need in a way that safeguard can understand. Each of these have a specific meaning to safeguard. For example. If a script uses the parameter named FuncUserName as a parameter to an operation, it is saying, give me the user name for the service account on the remote host.
 The following is a table containing the reserved parameter names applicable to Ssh scripting:
