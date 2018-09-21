@@ -53,7 +53,7 @@ Parameters | Array of strings | Parameters used to format the message identified
 **Defined Messages**
 
 Name | Value | Comment
----------- | -------- | --------------- 
+-------- | ---------- | ------------- 
 AccessRestricted | Password cannot be changed because access to account {0} is currently restricted. | {0} = Name of account
 AccountHasLoginApprovalsEnabled | Unable to continue with task as Login Approvals is enabled for account {0}. | {0} = Asset name
 AccountLocked | Password cannot be changed because account {0} is currently locked. | {0} = Name of account
