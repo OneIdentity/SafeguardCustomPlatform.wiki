@@ -1,4 +1,4 @@
-* [Command Reference](Command Reference)
+* [Command Reference](CommandReference)
 
 * [Writing a custom platform script](WritingACustomPlatformScript)
 
