@@ -22,6 +22,8 @@ Command | Description
 [Switch](Switch) | This switch statement allows the contents of a variable to be tested for a match against a list of values. Each value is called a case and the variable being switched on is checked for each case. If defined, the DefaultCase is executed if no match is found.
 [Throw](Throw) | The throw command logs the associated message and bubbles execution up to a try catch finally block. If the exception is not handled within the script, the code invoking the operation handles it and the operation is considered to have failed. 
 [Try](Try) | A try block is used to encapsulate commands. If any command throws within that try block, it will be handled by the corresponding catch. The finally block allows contained commands to execute regardless of any throws in the try block. 
+[UrlDecode](UrlDecode) | Convert a URL-encoded string into a decoded string
+[UrlEncode](UrlEncode) | Convert a text string into a URL-encoded string
 [Wait](Wait) | Pause execution of the script for the indicated number of seconds. 
 [WriteDiscoveredAccount](WriteDiscoveredAccount) | A mechanism for the script to return account discovery information to the client. 
 [WriteResponseObject](WriteResponseObject) | A mechanism for the script to return arbitrary data to the client. 
