@@ -16,6 +16,7 @@ Command | Description
 [Function](Function) | Execute a function. 
 [GetCookie](GetCookie) | Get the value of a cookie
 [GetFormValue](GetFormValue) | Get the value of a form input from a form object
+[HttpAuth](HttpAuth) | 
 [Log](Log) | Write a message to the operation debug log.
 [Receive](Receive) | Receive data via SSH or TN3270 from a remote host.
 [Return](Return) | The value to return from a function or operation. 
