@@ -2,6 +2,7 @@ The following table list the various scripting commands with a short description
 
 Command | Description
 --------- | -------------------
+[ClearCookie](ClearCookie) | Clear a cookie from the cookie storage to eliminate it from future requests
 [Comment](Comment) | A comment placeholder in the script.
 [ComparePasswordHash](ComparePasswordHash) | Compare a password hash obtained from a remote system with a hash generated from a password locally.
 [Condition](Condition) | Runs logic based on evaluation of an expression.
@@ -12,10 +13,12 @@ Command | Description
 [For](For) | Create a for loop.
 [ForEach](ForEach) | Executes a block of commands on each element in a collection of items.
 [Function](Function) | Execute a function. 
+[GetCookie](GetCookie) | Get the value of a cookie
 [Log](Log) | Write a message to the operation debug log.
 [Receive](Receive) | Receive data via SSH or TN3270 from a remote host.
 [Return](Return) | The value to return from a function or operation. 
 [Send](Send) | Send data via SSH or TN3270 to a remote host. 
+[SetCookie](SetCookie) | Add or update a cookie
 [SetItem](SetItem) | Create or update a variable and its value. 
 [Split](Split) | Splits the string contents of a variable or a string into substrings based on the delimiter characters supplied. 
 [Status](Status) | Publish a progress status message via the framework. 
