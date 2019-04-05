@@ -10,6 +10,7 @@ Command | Description
 [Disconnect](Disconnect) | Disconnect from a remote host.
 [DiscoverSshHostKey](DiscoverSshHostKey) | Gets the host key of a remote host.
 [Eval](Eval) | Evaluate/Execute an in-line expression.
+[ExtractJsonObject](ExtractJsonObject) | Convert a JSON text string into a JSON object
 [For](For) | Create a for loop.
 [ForEach](ForEach) | Executes a block of commands on each element in a collection of items.
 [Function](Function) | Execute a function. 
