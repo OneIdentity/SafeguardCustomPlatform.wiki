@@ -4,7 +4,7 @@ Define the authentication method to use with an HTTP request
 
 Parameter Name | Description | Required
 ------------ | ------------- | ----
-RequestObjectName| The name of the Request object to apply the authentication scheme | Yes
+RequestObjectName| The name of the Request object to apply the authentication method | Yes
 Type| The type of authentication.  Basic and Digest are currently supported | Yes
 Credentials| The values to provide for the selected authentication  | Yes
 
@@ -96,3 +96,5 @@ Set up Digest authentication for a request
   }
 }
 ```
+
+NOTE: It is strongly advised that you only use https:// URI scheme.
