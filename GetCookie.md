@@ -23,3 +23,6 @@ VariableName | The name of the variable to create or update with the cookie's va
 }
 ```
 
+**Compatibility**
+
+This command was introduced in Safeguard 2.7
