@@ -18,7 +18,9 @@ Command | Description
 [GetFormValue](GetFormValue) | Get the value of a form input from a form object
 [HttpAuth](HttpAuth) | Define the authentication method to use with an HTTP request
 [Log](Log) | Write a message to the operation debug log.
+[NewRequest](NewRequest) | Create a new HTTP request object.
 [Receive](Receive) | Receive data via SSH or TN3270 from a remote host.
+[Request](Request) | Issue an HTTP request.
 [Return](Return) | The value to return from a function or operation. 
 [Send](Send) | Send data via SSH or TN3270 to a remote host. 
 [SetCookie](SetCookie) | Add or update a cookie
