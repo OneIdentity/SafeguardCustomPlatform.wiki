@@ -28,3 +28,7 @@ Secure | A boolean flag to indicate whether the cookie should be flagged secure;
 **Secure Flag**
 
 A cookie that is flagged secure will only be transmitted to the remote HTTP server over a secure link, using HTTPS.
+
+**Compatibility**
+
+This command was introduced in Safeguard 2.7
