@@ -19,3 +19,7 @@ IsSecret | If true, causes the ResultVariable created to be flagged as secret so
 }
 
 ```
+
+**Compatibility**
+
+This command was introduced in Safeguard 2.7
