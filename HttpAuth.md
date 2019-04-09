@@ -98,3 +98,7 @@ Set up Digest authentication for a request
 ```
 
 NOTE: It is strongly advised that you only use https:// URI scheme.
+
+**Compatibility**
+
+This command was introduced in Safeguard 2.7
