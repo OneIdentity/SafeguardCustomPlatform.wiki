@@ -54,3 +54,7 @@ Retrieve Robert's info from the list of system users.
 When retrieving a value from an object name-pair (ie "Name": "Robert"), refer to its Value (Name.Value).
 
 Objects extracted using this component are JToken objects from the [Newtonsoft Json.NET](https://www.newtonsoft.com/json) framework.
+
+**Compatibility**
+
+This command was introduced in Safeguard 2.7
