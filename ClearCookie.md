@@ -21,3 +21,6 @@ Path | The path of the cookie to remove; defaults to / | No
 }
 ```
 
+**Compatibility**
+
+This command was introduced in Safeguard 2.7
