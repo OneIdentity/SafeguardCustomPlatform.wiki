@@ -26,7 +26,7 @@ CreateOrReplace | Create a new form object; if one already exists at FormObjectN
 
 ```
 {
-    "SetFormData": {
+    "SetFormValue": {
         "FormObjectName": "LoginForm",
         "InputName": "user_email",
         "Value": "%AccountEmailAddress%"
