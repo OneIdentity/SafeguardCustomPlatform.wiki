@@ -2,6 +2,7 @@ The following table list the various scripting commands with a short description
 
 Command | Description
 --------- | -------------------
+[BaseAddress](BaseAddress) | Set the base address for future HTTP requests
 [ClearCookie](ClearCookie) | Clear a cookie from the cookie storage to eliminate it from future requests
 [Comment](Comment) | A comment placeholder in the script.
 [ComparePasswordHash](ComparePasswordHash) | Compare a password hash obtained from a remote system with a hash generated from a password locally.
@@ -17,6 +18,7 @@ Command | Description
 [Function](Function) | Execute a function. 
 [GetCookie](GetCookie) | Get the value of a cookie
 [GetFormValue](GetFormValue) | Get the value of a form input from a form object
+[Headers](Headers) | Add or edit HTTP request headers
 [HttpAuth](HttpAuth) | Define the authentication method to use with an HTTP request
 [Log](Log) | Write a message to the operation debug log.
 [NewRequest](NewRequest) | Create a new HTTP request object.
