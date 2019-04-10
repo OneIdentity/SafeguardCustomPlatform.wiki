@@ -10,6 +10,7 @@ Command | Description
 [Disconnect](Disconnect) | Disconnect from a remote host.
 [DiscoverSshHostKey](DiscoverSshHostKey) | Gets the host key of a remote host.
 [Eval](Eval) | Evaluate/Execute an in-line expression.
+[ExtractFormData](ExtractFormData) | Extract form inputs from an HTML page
 [ExtractJsonObject](ExtractJsonObject) | Convert a JSON text string into a JSON object
 [For](For) | Create a for loop.
 [ForEach](ForEach) | Executes a block of commands on each element in a collection of items.
@@ -24,7 +25,8 @@ Command | Description
 [Return](Return) | The value to return from a function or operation. 
 [Send](Send) | Send data via SSH or TN3270 to a remote host. 
 [SetCookie](SetCookie) | Add or update a cookie
-[SetItem](SetItem) | Create or update a variable and its value. 
+[SetItem](SetItem) | Create or update a variable and its value.
+[SetFormValue](SetFormValue) | Set the value of a form input
 [Split](Split) | Splits the string contents of a variable or a string into substrings based on the delimiter characters supplied. 
 [Status](Status) | Publish a progress status message via the framework. 
 [Switch](Switch) | This switch statement allows the contents of a variable to be tested for a match against a list of values. Each value is called a case and the variable being switched on is checked for each case. If defined, the DefaultCase is executed if no match is found.
