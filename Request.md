@@ -56,4 +56,4 @@ ContentType | The MIME content type, for example "text/plain", or "application/j
 
 **Compatibility**
 
-This command was introduced in Safeguard 2.7
+This command was introduced in Safeguard 2.8
