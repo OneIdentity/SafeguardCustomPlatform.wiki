@@ -25,4 +25,4 @@ ContainsSecret | A boolean flag to indicate that the value may be a secret and s
 
 **Compatibility**
 
-This command was introduced in Safeguard 2.7
+This command was introduced in Safeguard 2.8
