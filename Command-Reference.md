@@ -21,7 +21,7 @@ Command | Description
 [Headers](Headers) | Add or edit HTTP request headers
 [HttpAuth](HttpAuth) | Define the authentication method to use with an HTTP request
 [Log](Log) | Write a message to the operation debug log.
-[NewRequest](NewRequest) | Create a new HTTP request object.
+[NewHttpRequest](NewHttpRequest) | Create a new HTTP request object.
 [Receive](Receive) | Receive data via SSH or TN3270 from a remote host.
 [Request](Request) | Issue an HTTP request.
 [Return](Return) | The value to return from a function or operation. 
