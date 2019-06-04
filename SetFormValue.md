@@ -36,4 +36,4 @@ CreateOrReplace | Create a new form object; if one already exists at FormObjectN
 
 **Compatibility**
 
-This command was introduced in Safeguard 2.7
+This command was introduced in Safeguard 2.8
