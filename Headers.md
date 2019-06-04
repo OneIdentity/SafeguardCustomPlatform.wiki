@@ -23,4 +23,4 @@ AddHeaders | The names and values of the headers to add to the request | Yes
 
 **Compatibility**
 
-This command was introduced in Safeguard 2.7
+This command was introduced in Safeguard 2.8
