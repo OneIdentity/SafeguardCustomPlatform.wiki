@@ -101,4 +101,4 @@ NOTE: It is strongly advised that you only use https:// URI scheme.
 
 **Compatibility**
 
-This command was introduced in Safeguard 2.7
+This command was introduced in Safeguard 2.8
