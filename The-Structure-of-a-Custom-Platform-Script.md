@@ -14,7 +14,7 @@ This is a required property, used by Safeguard to identify the platform type man
 
 ```"Backend": "Scriptable"```
 
-Safeguard uses various "back ends" to manage platforms using different technologies. Currenlty, all custom platform scripts are managed by a single back end, named Scriptable. This property is required, and should always have the value "Scriptable".
+Safeguard uses various "back ends" to manage platforms using different technologies. Currently, all custom platform scripts are managed by a single back end, named Scriptable. This property is required, and should always have the value "Scriptable".
 
 ### Meta Data
 
