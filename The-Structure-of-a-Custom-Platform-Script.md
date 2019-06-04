@@ -25,7 +25,7 @@ Safeguard uses various "back ends" to manage platforms using different technolog
       "Description": "Platform script to support my cool in-house web based application"
      }
 
-The Meta property was introduced in Safeguard 2.8, and takes an object value. This object may contain any valid JSON name-value pairs, and is intended to carry any meta-data you wish to include in the script.
+The Meta property was introduced in Safeguard 2.8, and takes an object value. This object may contain any valid JSON name-value pairs, and is intended to carry any metadata you wish to include in the script.
 
 ### The Operations
 
