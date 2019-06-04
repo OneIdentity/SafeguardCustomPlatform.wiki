@@ -10,7 +10,7 @@ ObjectName | The name of the variable to create or update with the new HTTP requ
 
 ```
 {
-    "NewRequest": {
+    "NewHttpRequest": {
         "ObjectName": "LoginFormRequest"
     }
 }
