@@ -18,4 +18,4 @@ ObjectName | The name of the variable to create or update with the new HTTP requ
 
 **Compatibility**
 
-This command was introduced in Safeguard 2.7
+This command was introduced in Safeguard 2.8
