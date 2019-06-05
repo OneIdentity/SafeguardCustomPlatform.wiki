@@ -111,6 +111,8 @@ In addition to the operation handlers above, you may define your own re-usable s
         "Do": [ ]
     }
 
+Functions are invoked using the [Function command](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Function).
+
 ### Parameters
 
 Operation handlers and functions are passed values, either from another call within the script, or from Safeguard when entering the script. The operation handler or function declares the parameters it supports in the parameters array. Each parameter object must define a value type, which may be one of the following:
