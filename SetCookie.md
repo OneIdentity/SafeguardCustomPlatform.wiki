@@ -31,4 +31,4 @@ A cookie that is flagged secure will only be transmitted to the remote HTTP serv
 
 **Compatibility**
 
-This command was introduced in Safeguard 2.7
+This command was introduced in Safeguard 2.8
