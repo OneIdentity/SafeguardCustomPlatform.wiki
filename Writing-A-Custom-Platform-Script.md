@@ -1,4 +1,4 @@
-<h3><i>... for SSH that **Safeguard understands</i></h3>
+<h3><i>... for SSH that Safeguard understands</i></h3>
 
 -----------
 
