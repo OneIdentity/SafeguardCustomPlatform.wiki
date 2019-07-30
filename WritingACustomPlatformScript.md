@@ -1,0 +1,1 @@
+This content has moved to [Writing a Custom Platform Script](../Writing-A-Custom-Platform-Script).
