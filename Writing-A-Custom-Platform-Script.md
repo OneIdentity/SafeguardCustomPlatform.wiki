@@ -1,6 +1,8 @@
-# Writing a custom platform script for SSH that Safeguard understands
+<h3><i>... for SSH that **Safeguard understands</i></h3>
 
-There is an [Example Linux Script](https://github.com/OneIdentity/SafeguardCustomPlatform/blob/master/SampleScripts/GenericLinux.json) which will be useful in providing an example for context as you read this document.
+-----------
+
+There is a sample [Generic Linux](https://github.com/OneIdentity/SafeguardCustomPlatform/blob/master/SampleScripts/GenericLinux.json) script which will be useful in providing an example for context as you read this document.
 
 Scripts will be written with the intent to work with safeguard. To accomplish this, we need to understand a little about how safeguard and the custom platform engine interact. Safeguard communicates with custom platform engine via a predefined set of operations and parameters. 
 A script does not need to support all of the operations. Typically, the script would support at least CheckSystem, CheckPassword, ChangePassword and DiscoverSshHostKey. The operations that a script can support include:
