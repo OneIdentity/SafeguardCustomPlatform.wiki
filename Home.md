@@ -2,10 +2,8 @@
 
 * [The Structure of a Custom Platform Script](The-Structure-of-a-Custom-Platform-Script)
 
+* [Writing a Custom Platform Script](WritingACustomPlatformScript)
+
 * [Command Reference](Command-Reference)
 
-* [Writing a custom platform script](WritingACustomPlatformScript)
-
-* Example Scripts
-  * [Linux](https://github.com/OneIdentity/SafeguardCustomPlatform/blob/master/SampleScripts/GenericLinux.json)
-  * [RACF/TN3270](https://github.com/OneIdentity/SafeguardCustomPlatform/blob/master/SampleScripts/GenericRacfTn3270.json)
+* [Sample Scripts](https://github.com/OneIdentity/SafeguardCustomPlatform/blob/master/SampleScripts)
