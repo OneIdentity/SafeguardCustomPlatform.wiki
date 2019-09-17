@@ -26,7 +26,7 @@
   Rather than starting from scratch, it is recommended that you download and modify an
   existing sample when creating your first custom platform scripts.
 
-* **[TN3270/TN5250 For SPP and SPS](https://github.com/OneIdentity/SafeguardCustomPlatform/tree/master/PatternFiles)**
+* **[TN3270/TN5250 for SPP and SPS](https://github.com/OneIdentity/SafeguardCustomPlatform/tree/master/PatternFiles)**
 
   Safeguard for Privileged Passwords (SPP) supports session access requests to 
   communicate with mainframes using software terminal emulation telnet sessions and 
