@@ -6,7 +6,7 @@ Parameter Name | Description | Required
 ------------ | ------------- | ----
 ConnectionObjectName | The string that identifies the connection | Yes
 Type | The type of connection required; e.g. Ssh, Tn3270, Telnet | Yes
-NetworkAddress | The network address of the target host | No
+NetworkAddress | The network address of the target host | Yes
 Port | Port number | No
 Login | The login name to use for the connection | Yes
 Password | The login password to use for the connection | No
