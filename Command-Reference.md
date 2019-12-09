@@ -11,6 +11,7 @@ Command | Description
 [Disconnect](Disconnect) | Disconnect from a remote host.
 [DiscoverSshHostKey](DiscoverSshHostKey) | Gets the host key of a remote host.
 [Eval](Eval) | Evaluate/Execute an in-line expression.
+[ExecuteCommand](ExecuteCommand) | Execute a command on the remote host
 [ExtractFormData](ExtractFormData) | Extract form inputs from an HTML page
 [ExtractJsonObject](ExtractJsonObject) | Convert a JSON text string into a JSON object
 [For](For) | Create a for loop.
