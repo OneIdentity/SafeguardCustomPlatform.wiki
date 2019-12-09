@@ -1,0 +1,58 @@
+# ExecuteCommand
+An alternate method for connecting to a remote host. This does not allocate a pseudo-terminal so it can only be used to execute a command that does not prompt for user input. The output from the command is made available in the selected __BufferName__ variable. An exception is thrown if any error output is produced by the command.     
+__Disconnect__ should be used to close the connection when it is no longer required.
+
+Note: This method is only supported for SSH connections.  
+Send and Receive cannot be used on a connection object opened using __ExecuteCommand__. 
+The remote SSH server may impose a limit on the quantity of output returned for a single command.    
+Supported in RSMS Version >= 1.7.740    
+
+**Parameters**    
+
+Parameter Name	        |Description	                             |Required
+------------------------|--------------------------------------------|---------------
+ConnectionObjectName|The variable name that identifies the connection|Yes
+NetworkAddress|The network address of the target host|Yes
+Port|Port number|No
+Login|The login name to use for the connection|Yes
+Password|The login password to use for the connection|No
+UserKey|The user public key for authentication|No
+HostKey|The host key for host|No
+CheckHostKey|If true, compare the host key with the one provided by the remote server|No
+AutoAdjustCiphers|Adjust or not the list of Ciphers when connecting to the SSH server|No
+Timeout|Optional Timeout|No
+SoftwareVersionVariableName|Variable that will be used to report the remote server’s software name and version, if the remote server provides this information|No
+ReuseConnection|If true, then the open connection identified by ConnectionObjectname will be reused. If false, then a new connection will be opened reusing the previous connection parameters|No
+Command|The command to run on this connection|Yes
+BufferName|The name of the variable to contain the output from the command|Yes
+CommandContainsSecret|If true, the command contains sensitive information and should not be logged|No
+OutputContainsSecret|If true, the output from the command may contain sensitive information and should not be logged|No
+
+**Example**     
+Run a sequence of 2 commands using the same connection     
+```
+{       
+    "ExecuteCommand": {    
+        "ConnectionObjectName": "Global:ConnectSsh",
+        "Port": "%Port%",
+        "NetworkAddress": "%Address%",
+        "Login": "%UserName%",
+        "Password": "%Password::$%",
+        "UserKey": "%LoginKey::$%",
+        "CheckHostKey": "%CheckHostKey%",
+        "Hostkey": "%HostKey::$%",
+        "Timeout": "%Timeout%",
+	"ReuseConnection": false,
+	"Command": "whoami",
+	"BufferName": "CmdOutput"
+   }
+},
+{
+    "ExecuteCommand": {
+        "ConnectionObjectName": "Global:ConnectSsh",
+	"ReuseConnection": true,
+        "Command": "hostname",
+	"BufferName": "CmdOutput"
+   }
+}
+```
