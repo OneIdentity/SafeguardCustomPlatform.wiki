@@ -4,8 +4,11 @@ __Disconnect__ should be used to close the connection when it is no longer requi
 
 Note: This method is only supported for SSH connections.  
 Send and Receive cannot be used on a connection object opened using __ExecuteCommand__. 
-The remote SSH server may impose a limit on the quantity of output returned for a single command.    
-Supported in RSMS Version >= 1.7.740    
+The remote SSH server may impose a limit on the quantity of output returned for a single command.   
+ 
+**Compatibility**
+
+This command was introduced in Safeguard 2.11   
 
 **Parameters**    
 
