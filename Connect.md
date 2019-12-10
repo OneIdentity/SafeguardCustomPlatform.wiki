@@ -22,7 +22,7 @@ UseSsl | Use SSL encryption or not | No
 SkipServerCertValidation | Skip Server Certification Validation or not | No
 CheckHostKey | If true, compare the host key with the one provided by the remote server, if supported| No
 SoftwareVersionVariableName | Variable that will be used to report the remote server’s software name and version, if the remote server provides this information | No
-TerminalType | Terminal type to use for this connection, if supported by the remote server. Supported in RSMS Version >= 1.7.740 | No
+TerminalType | Terminal type to use for this connection, if supported by the remote server. This parameter was added in Safeguard 2.11 | No
 
 **Example:**
 ```
