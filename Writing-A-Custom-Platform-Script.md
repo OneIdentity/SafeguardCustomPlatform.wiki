@@ -45,7 +45,7 @@ The following is a table containing the reserved parameter names applicable to S
 `EnablePassword` | `Secret` | The enable password sent to the Pix OS.
 `FuncPassword` | `Secret` | The password for the service account.
 `FuncUserName` | `String` | The user name for the service account.
-`FuncUserDomain` | `String` | The domain of the service account.
+`FuncUserDomain` | `String` | The domain of the service account. Including this parameter signals to Safeguard to display the Directory Account authentication type in the Asset connection dialog. 
 `HostKey` | `String` | Expected public SSH key of the remote host used. 
 `NewPassword` | `Secret` | The new password to be given to the account specified in `AccountUserName` for the `ChangePassword` operation.
 `Port` | `Integer` | The port of the remote host.
