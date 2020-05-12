@@ -8,7 +8,7 @@ Name | The name of the account | Yes
 UserId | The ID of the account | No
 GroupId | The group ID of the account | No
 Groups | The list of groups for this account, see below | No
-FilterQuery | A Dictionary of filtering rules | Yes
+FilterQuery | A Dictionary of filtering rules, see below | Yes
 
 **Groups**
 
