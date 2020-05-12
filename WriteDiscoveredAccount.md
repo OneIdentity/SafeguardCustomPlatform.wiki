@@ -17,7 +17,7 @@ Parameter Name | Description | Required
 Name | The name of the group | No
 Id | The ID of the group | No
 
-**FilterGuery**
+**FilterQuery**
 Parameter Name | Description | Required
 ------------ | ------------- | ----
 UserName | The Rule for UserName, '' for all | Yes
