@@ -8,6 +8,7 @@ Name | The name of the account | Yes
 UserId | The ID of the account | No
 GroupId | The group ID of the account | No
 Groups | The list of groups for this account, see below | No
+FilterQuery | A Dictionary of filtering rules | Yes
 
 **Groups**
 
@@ -16,6 +17,14 @@ Parameter Name | Description | Required
 Name | The name of the group | No
 Id | The ID of the group | No
 
+**FilterGuery**
+Parameter Name | Description | Required
+------------ | ------------- | ----
+UserName | The Rule for UserName, '' for all | Yes
+UserId | The Rule for UserId, '' for all | Yes
+Group | The Rule for Group, '' for all | Yes
+GroupId | The Rule for GroupId, '' for all | Yes
+RelativeId | The Rule for RelativeId, '' for all | Yes
 
 **Example:**
 
@@ -24,18 +33,8 @@ Id | The ID of the group | No
   "WriteDiscoveredAccount": {
     "Name": "Tom",
     "UserId": "1234",
-    "Groups": [
-      {
-        "Name": "groupName1"
-      },
-      {
-        "Id": "654"
-      },
-      {
-        "Id": "987",
-        "Name": "groupName3"
-      }
-    ]
+    "Groups": "[ { 'Name': 'groupName1' }, { 'Id': '654' }, { 'Id': '987', 'Name': 'groupName3' }, ]",
+    "FilterQuery": "{'UserName':'','UserId':'1-9223372036854775807','Group':'','GroupId':'','RelativeId':''}"
   }
 }
 ```
@@ -58,7 +57,8 @@ Id | The ID of the group | No
       "Name": "%AccountName%",
       "UserId": "%AccountUID%",
       "GroupId": "%AccountGID%",
-      "Groups": "%{GroupList}%"
+      "Groups": "%{GroupList}%",
+      "FilterQuery": "{'UserName':'','UserId':'','Group':'','GroupId':'','RelativeId':''}"
     }
   }
 ```
