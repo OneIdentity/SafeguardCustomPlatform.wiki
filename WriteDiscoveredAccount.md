@@ -20,6 +20,7 @@ Id | The ID of the group | No
 **FilterQuery**
 Parameter Name | Description | Required
 ------------ | ------------- | ----
+Rules | Array of rules | Yes
 UserName | The Rule for UserName, '' for all | Yes
 UserId | The Rule for UserId, '' for all | Yes
 Group | The Rule for Group, '' for all | Yes
