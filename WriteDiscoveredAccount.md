@@ -63,3 +63,26 @@ RelativeId | The Rule for RelativeId, '' for all | Yes
     }
   }
 ```
+**Example three:**
+
+```
+  {
+    "SetItem": {
+      "Name": "GroupList",
+      "Value": "%{new List<DiscoverGroup>();}%"
+    }
+  },
+  {
+    "Eval": {
+      "Expression": "%{GroupList.Add(new DiscoverGroup{Name=GroupName, Id=GroupId})}%"
+    }
+  },
+  {
+    "WriteDiscoveredAccount": {
+      "Name": "%AccountName%",
+      "UserId": "%AccountUID%",
+      "GroupId": "%AccountGID%",
+      "Groups": "%{GroupList}%"
+    }
+  }
+```
