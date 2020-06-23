@@ -35,7 +35,7 @@ RelativeId | The Rule for RelativeId, '' for all | Yes
     "Name": "Tom",
     "UserId": "1234",
     "Groups": "[ { 'Name': 'groupName1' }, { 'Id': '654' }, { 'Id': '987', 'Name': 'groupName3' }, ]",
-    "FilterQuery": "{'UserName':'','UserId':'1-9223372036854775807','Group':'','GroupId':'','RelativeId':''}"
+    "FilterQuery": "{'Rules': [{'Name':'any UserId > 0','Type':'Constraints','Filters':{'UserName':'','UserId':'1-9223372036854775807','Group':null,'GroupId': '','RelativeId': null}}]}"
   }
 }
 ```
