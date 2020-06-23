@@ -59,7 +59,7 @@ RelativeId | The Rule for RelativeId, '' for all | Yes
       "UserId": "%AccountUID%",
       "GroupId": "%AccountGID%",
       "Groups": "%{GroupList}%",
-      "FilterQuery": "{'UserName':'','UserId':'','Group':'','GroupId':'','RelativeId':''}"
+      "FilterQuery": "{'Rules': [{'Name':'All','Type':'Constraints','Filters':{'UserName':'','UserId':'','Group':'','GroupId':'','RelativeId':''}}]}"
     }
   }
 ```
