@@ -87,4 +87,4 @@ RelativeId | The Rule for RelativeId, '' for all | Yes
   }
 ```
 
-*Example three will use the default account filtering rules associated with the asset.  Specifying a FilterQuery object overrides the assigned filtering rules of the asset.
+*Example three will use the default account filtering rules associated with the asset.  Specifying a FilterQuery object overrides the assigned filtering rules to the asset.
