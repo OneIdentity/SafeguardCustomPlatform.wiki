@@ -87,4 +87,4 @@ RelativeId | The Rule for RelativeId, '' for all | Yes
   }
 ```
 
-*Example three will use the account filtering rules associated with the asset.  Specifying a FilterQuery object will override the associated filtering rules of the asset.
+*Example three will use the account discovery filtering rules associated with the asset.  Specifying a FilterQuery object will override the associated filtering rules of the asset.
