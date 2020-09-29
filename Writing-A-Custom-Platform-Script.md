@@ -14,6 +14,9 @@ A script does not need to support all of the operations. Typically, the script w
 * `DiscoverAccounts` – Get a list of accounts with associated information for a given asset.
 * `DisableAccount` – Enable the specified account on an asset.
 * `EnableAccount` – Disable the specified account on an asset.
+* `ChangeSshKey` – Configure or remove an authorized key for a given account on an asset.
+* `CheckSshKey` – Check if a given SSH key is configured in a user account's authorized key file on an asset.
+* `DiscoverAuthorizedKeys` – Report all the authorized keys configured for a specified account on an asset.    
 
 Within the script, each operation defines what information it expects by defining an array of parameters. The parameter definition includes:
 
@@ -47,11 +50,15 @@ The following is a table containing the reserved parameter names applicable to S
 `FuncUserName` | `String` | The user name for the service account.
 `FuncUserDomain` | `String` | The domain of the service account. Including this parameter signals to Safeguard to display the Directory Account authentication type in the Asset connection dialog. 
 `HostKey` | `String` | Expected public SSH key of the remote host used. 
-`NewPassword` | `Secret` | The new password to be given to the account specified in `AccountUserName` for the `ChangePassword` operation.
+`NewPassword` | `Secret` | The new password to be given to the account specified in `AccountUserName` for the `ChangePassword` operation.  
+`NewSshKey` | `String` | The public key to be configured in the selected account's authorized key file for the `ChangeSshKey` operation.  
+`NewSshPrivateKey` | `Secret` | The private key, optionally used to test the authorized key configured by the `ChangeSshKey` operation.  
+`OldSshKey` | `String` | The SSH key to be removed by the `ChangeSshKey` operation, or verified by the `CheckSshKey` operation, for the user specified in `AccountUserName`.  
 `Port` | `Integer` | The port of the remote host.
 `Timeout` | `Integer` | The timeout value used when establishing a connection to the remote host.
 `UserKey` | `Secret` | Can be used in place of a `FuncPassword`. SSH private key of the user account.
 
-The script will need to communicate status and results. For example, let’s take the `DiscoverAccounts operation`.  This could take a while, the script may want to report back progress. This is accomplished by using the status command (see example script). The script will need to supply data on the accounts that it has discovered. This can be done with the `WriteDiscoveredAccount` command. `WriteDiscoveredAccount` and `WriteResponseObject` are commands that store data that can then be retrieved by the calling entity. Lastly, the script will need to indicate whether it succeeded of failed in its execution of the designated operation. The script does this with the return value supplied by the operation. A return of true indicates that the operation succeeded. Anything else is deemed a failure.
+The script will need to communicate status and results. For example, let’s take the `DiscoverAccounts operation`.  This could take a while, the script may want to report back progress. This is accomplished by using the status command (see example script). The script will need to supply data on the accounts that it has discovered. This can be done with the `WriteDiscoveredAccount` command. `WriteDiscoveredAccount`, `WriteResponseObject`, `WriteDiscoveredService` and `WriteDiscoveredSshKey` are commands that store data that can then be retrieved by the calling entity. Lastly, the script will need to indicate whether it succeeded of failed in its execution of the designated operation. The script does this with the return value supplied by the operation. A return of true indicates that the operation succeeded. Anything else is deemed a failure. A script may also `Throw` an exception to stop execution immediately, and report an error for the operation.
+
 
 
