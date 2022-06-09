@@ -6,7 +6,7 @@ Parameter Name | Description | Required
 ------------ | ------------- | ----
 RequestObjectName | The name of the variable that contains the HTTP request object | Yes
 ResponseObjectName| An option variable name; the response to the request will be stored in this variable if present | No
-Verb | The HTTP verb for the request (e.g. Get, or Post) | Yes
+Verb | The HTTP verb for the request (e.g. Get, Post, Put, Delete) | Yes
 Url | The URL of the request | Yes
 SubstitutionInUrl | Whether to perform variable substitution and inline-expression parsing on the Url property, defaults to false | No
 Content | The request body content as an object. Defaults to empty. See below for the structure of this property. | No
