@@ -44,8 +44,8 @@ The following is a table containing the reserved parameter names applicable to S
 `AssetName` | `String` | The name of the asset, or remote host, which holds the account(s). This is largely used in messages to report status or errors.
 `CheckHostKey` | `Boolean` | Whether to validate the SSH host key.
 `DelegationPrefix` | `String` | The delegation prefix to use for privilege elevation, for example, `sudo`.
-`DiscoveryRules` | `Array` | The filters for the `DiscoverAccounts` operation that limit which accounts are returned.
-`EnablePassword` | `Secret` | The enable password sent to the Pix OS.
+`DiscoveryQuery` | `Object` | The filters for the `DiscoverAccounts` operation that limit which accounts are returned.
+`EnablePassword` | `Secret` | The password for the 'enable' privileged user, used on Cisco platforms to elevate privilege. Note: the PrivilegedUser parameter must also be configured, with the default value 'enable'.
 `FuncPassword` | `Secret` | The password for the service account.
 `FuncUserName` | `String` | The user name for the service account.
 `FuncUserDomain` | `String` | The domain of the service account. Including this parameter signals to Safeguard to display the Directory Account authentication type in the Asset connection dialog. 
@@ -55,6 +55,7 @@ The following is a table containing the reserved parameter names applicable to S
 `NewSshPrivateKey` | `Secret` | The private key, optionally used to test the authorized key configured by the `ChangeSshKey` operation.  
 `OldSshKey` | `String` | The SSH key to be removed by the `ChangeSshKey` operation, or verified by the `CheckSshKey` operation, for the user specified in `AccountUserName`.  
 `Port` | `Integer` | The port of the remote host.
+`PrivilegedUser` | `String` | The name of the privileged 'account', which is used to elevate privileges, but cannot be used to login directly, e.g. 'enable' on cisco platforms, 'expert' on Checkpoint platforms.
 `Timeout` | `Integer` | The timeout value used when establishing a connection to the remote host.
 `UserKey` | `Secret` | Can be used in place of a `FuncPassword`. SSH private key of the user account.
 
