@@ -33,7 +33,7 @@ Safeguard currently supports a number of operation types. Each type is optional 
 
 | Operation Type Name | Description |
 |---------------------|-------------|
-| CheckSystem | Verify that we can connect to the remote system, and option perform any checks required to verify that we will be able to perform management operations on that system. For example, check the permissions of the functional account in use. |
+| CheckSystem | Verify that we can connect to the remote system, and optionally perform any checks required to verify that we will be able to perform management operations on that system. For example, check the permissions of the functional account in use. |
 | CheckPassword | Check that the password provided for the named account is valid. This operation should result in one of three outcomes: The operation succeeded and the password is correct; or the operation succeeded and the password is incorrect; or the operation failed so we could not establish whether the password is correct. |
 | ChangePassword | Change the password for the given account. |
 | DiscoverSshHostKey | If the script relies on SSH to communicate with the remote system, Safeguard will use this operation to obtain and verify the host key of the remote system when connecting for the first time. When using SSH it is highly recommended that you provide this operation. |
