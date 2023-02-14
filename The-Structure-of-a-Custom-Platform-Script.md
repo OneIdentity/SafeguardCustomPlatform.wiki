@@ -36,10 +36,16 @@ Safeguard currently supports a number of operation types. Each type is optional 
 | CheckSystem | Verify that we can connect to the remote system, and optionally perform any checks required to verify that we will be able to perform management operations on that system. For example, check the permissions of the functional account in use. |
 | CheckPassword | Check that the password provided for the named account is valid. This operation should result in one of three outcomes: The operation succeeded and the password is correct; or the operation succeeded and the password is incorrect; or the operation failed so we could not establish whether the password is correct. |
 | ChangePassword | Change the password for the given account. |
-| DiscoverSshHostKey | If the script relies on SSH to communicate with the remote system, Safeguard will use this operation to obtain and verify the host key of the remote system when connecting for the first time. When using SSH it is highly recommended that you provide this operation. |
-| ChangeSshKey | This operation is used to update a user's public key when that user is using private/public key authentication |
+| DiscoverSshHostKey | If the script relies on SSH to communicate with the remote system, Safeguard will use this operation to obtain and verify the host key of the remote system when connecting for the first time. When using SSH, Safeguard requires that you provide this operation. |
+| ChangeSshKey | This operation is used to add or replace a user's authorized key when that user is using SSH key authentication |
+| RemoveAuthorizedKey| This operation is used to remove a user's authorized key when that user is using SSH key authentication |
+| DiscoverAuthorizedKeys | User to discover all the authorized keys configured for a user account |
 | EnableAccount | Used to enable a user account |
-| DisableAccount | User to disable a user account |
+| DisableAccount | Used to disable a user account |
+| CheckSshKey| Used to check whether an authorized key is configured for a user account |
+| DiscoverAccounts | Used to discover all user accounts on a remote host |
+| DiscoverServices| Used to discover all systems (of predefined types) running as user accounts on a windows system |
+| UpdateDependentSystem| Used to update the password for all systems running on a windows host as a selected user account |
 
 Safeguard will automatically determine the operations supported by your script, determined by their presence in your script. Every operation type you include has the same format in the script:
 
