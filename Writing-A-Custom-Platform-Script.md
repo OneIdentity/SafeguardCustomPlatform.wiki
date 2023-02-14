@@ -1,22 +1,25 @@
-<h3><i>... for SSH that Safeguard understands</i></h3>
+<h3><i>... that Safeguard understands</i></h3>
 
 -----------
 
-There is a sample [Generic Linux](https://github.com/OneIdentity/SafeguardCustomPlatform/blob/master/SampleScripts/SSH/GenericLinux.json) script which will be useful in providing an example for context as you read this document.
+There are a selection of sample scripts, e.g. [Generic Linux](https://github.com/OneIdentity/SafeguardCustomPlatform/blob/master/SampleScripts/SSH/GenericLinux.json) that will be useful in providing an example for context as you read this document.
 
 Scripts will be written with the intent to work with Safeguard. To accomplish this, we need to understand a little about how Safeguard and the custom platform engine interact. Safeguard communicates with custom platform engine via a predefined set of operations and parameters. 
-A script does not need to support all of the operations. Typically, the script would support at least `CheckSystem`, `CheckPassword`, `ChangePassword` and `DiscoverSshHostKey`. The operations that a script can support include:
+A script does not need to support all of the operations. Typically, a script that communicates using SSH would support at least `CheckSystem`, `CheckPassword`, `ChangePassword` and `DiscoverSshHostKey`. The operations that a script can support include:
 
-* `CheckSystem` – Verify that the service account has access to the remote host.
+* `CheckSystem` – Verify that the service account has privileged access to the remote host.
 * `CheckPassword` – Verify that the given account user and password are valid on the remote host.
 * `ChangePassword` – Change the password for the given user on the remote host.
 * `DiscoverSshHostKey` – Get the SSH host key of the remote host.
 * `DiscoverAccounts` – Get a list of accounts with associated information for a given asset.
-* `DisableAccount` – Enable the specified account on an asset.
-* `EnableAccount` – Disable the specified account on an asset.
-* `ChangeSshKey` – Configure or remove an authorized key for a given account on an asset.
+* `DiscoverServices` - Get a list of systems (e.g. Windows Services, Scheduled Tasks, IIS application pools, COM+ applications) running as user accounts on a given Windows asset.
+* `DisableAccount` – Disable the specified account on an asset.
+* `EnableAccount` – Enable the specified account on an asset.
+* `ChangeSshKey` – Configure or replace an authorized key for a given account on an asset.
 * `CheckSshKey` – Check if a given SSH key is configured in a user account's authorized key file on an asset.
 * `DiscoverAuthorizedKeys` – Report all the authorized keys configured for a specified account on an asset.    
+* `UpdateDependentSystem` - Update the password for all systems running on a windows asset as a given user account.
+* `RemoveAuthorizedKey` - Remove an authorized key for a specified account on an asset.    
 
 Within the script, each operation defines what information it expects by defining an array of parameters. The parameter definition includes:
 
@@ -33,33 +36,56 @@ Within the script, each operation defines what information it expects by definin
 * `Required` – Whether this parameter is required (optional, default true.)
 * `DefaultValue` – if this parameter is not supplied use the indicated value. (Only usable for parameters that are not required)
 
-Safeguard invokes these operations with the needed data passed in as parameters. There are currently **36 reserved parameter names** to facilitate communication between Safeguard and the custom platform engine. Those applicable to SSH scripts are listed in the table below. These reserved parameters have fixed data types. The data types for these reserved parameters are validated as part script validation during upload. The intent of these fixed parameter names and types is to allow scripts to communicate what data they need in a way that Safeguard can understand. Each of these have a specific meaning to Safeguard. For example. If a script uses the parameter named `FuncUserName` as a parameter to an operation, it is saying, give me the user name for the service account on the remote host.
-The following is a table containing the reserved parameter names applicable to SSH scripting:
+Safeguard invokes these operations with the needed data passed in as parameters. The following list shows the reserved parameters that can be used to facilitate communication between Safeguard and the custom platform engine. These reserved parameters have fixed data types. The data types for these reserved parameters are validated as part script validation during upload. The intent of these fixed parameter names and types is to allow scripts to communicate what data they need in a way that Safeguard can understand. Each of these have a specific meaning to Safeguard. For example. If a script uses the parameter named `FuncUserName` as a parameter to an operation, it is saying, give me the user name for the service account on the remote host.
 
 **Name** | **Type** | **Notes**
 ------------ | ------------- | ---------------
-`AccountPassword` | `Secret` | The password of the account being manipulated.
-`AccountUserName` | `String` | The account user for the account being manipulated.
-`Address` | `String` | The address of the remote host.
+`AccountDn` | `String` | The distinguished name of the account being manipulated.
+`AccountPassword` | `Secret` | The current password of the account being manipulated.
+`AccountUserName` | `String` | The account name for the account being manipulated.
+`Address` | `String` | The address of the remote host. This must be supported for custom platforms.
 `AssetName` | `String` | The name of the asset, or remote host, which holds the account(s). This is largely used in messages to report status or errors.
-`CheckHostKey` | `Boolean` | Whether to validate the SSH host key.
+`ChangeComPlus` | `Boolean` | Whether to update Com+ applications on a windows asset as part of the UpdateDependentSystem operation.
+`ChangeIis` | `Boolean` | Whether to update IIS application pools on a windows asset as part of the UpdateDependentSystem operation.
+`ChangeService` | `Boolean` | Whether to update windows services on a windows asset as part of the UpdateDependentSystem operation.
+`ChangeTask` | `Boolean` | Whether to update scheduled tasks on a windows asset as part of the UpdateDependentSystem operation.
+`CheckHostKey` | `Boolean` | Whether to validate the SSH host key on connection.
 `DelegationPrefix` | `String` | The delegation prefix to use for privilege elevation, for example, `sudo`.
-`DiscoveryQuery` | `Object` | The filters for the `DiscoverAccounts` operation that limit which accounts are returned.
+`DependentPassword` | `Secret` | The new password to set for dependent systems in the UpdateDependentSystem operation.
+`DependentUsername` | `String` | The account name to target when updating dependent systems in the UpdateDependentSystem operation.
+`DiscoveryQuery` | `Object` | The filters for the `DiscoverAccounts` and `DiscoverAssets` operations that limit the data returned. 
+`DomainName` | `String` | The domain name of the account being manipulated.
 `EnablePassword` | `Secret` | The password for the 'enable' privileged user, used on Cisco platforms to elevate privilege. Note: the PrivilegedUser parameter must also be configured, with the default value 'enable'.
+`FuncAccountDn` | `String` | The distinguished name for the service account.
 `FuncPassword` | `Secret` | The password for the service account.
 `FuncUserName` | `String` | The user name for the service account.
 `FuncUserDomain` | `String` | The domain of the service account. Including this parameter signals to Safeguard to display the Directory Account authentication type in the Asset connection dialog. 
-`HostKey` | `String` | Expected public SSH key of the remote host used. 
+`FuncUserNetBiosName` | `String` | The Netbios name for the domain of the service account. 
+`HostKey` | `String` | Expected public SSH key of the remote host used. Required for SSH platforms if CheckHostKey is true.
+`NetBiosname` | `String` |  Netbios name for the domain of the account being manipulated.
 `NewPassword` | `Secret` | The new password to be given to the account specified in `AccountUserName` for the `ChangePassword` operation.  
 `NewSshKey` | `String` | The public key to be configured in the selected account's authorized key file for the `ChangeSshKey` operation.  
+`NewSshKeyComment` | `String` | An optional comment to configure for the new authorized key in the `ChangeSshKey` operation.  
 `NewSshPrivateKey` | `Secret` | The private key, optionally used to test the authorized key configured by the `ChangeSshKey` operation.  
-`OldSshKey` | `String` | The SSH key to be removed by the `ChangeSshKey` operation, or verified by the `CheckSshKey` operation, for the user specified in `AccountUserName`.  
-`Port` | `Integer` | The port of the remote host.
+`ObjectSid` | `String` | The SID of the account being manipulated, if the account is a domain account.  
+`OldSshKey` | `String` | The SSH key to be removed by the `ChangeSshKey` or `RemoveAuthorizedKey` operation, or verified by the `CheckSshKey` operation, for the user specified in `AccountUserName`.  
+`Port` | `Integer` | The port to connect to on the remote host.
 `PrivilegedUser` | `String` | The name of the privileged 'account', which is used to elevate privileges, but cannot be used to login directly, e.g. 'enable' on cisco platforms, 'expert' on Checkpoint platforms.
-`Timeout` | `Integer` | The timeout value used when establishing a connection to the remote host.
-`UserKey` | `Secret` | Can be used in place of a `FuncPassword`. SSH private key of the user account.
+`RestartService` | `Boolean` | Whether to restart updated systems after changing the password as part of the UpdateDependentSystem operation.
+`ServiceDiscoveryQuery` | `Object` | The filters for the `DiscoverServices` operation that limit the data returned. 
+`SkipServerCertValidation` | `Boolean` | If true, do not validate SSL certificates when using SSL.
+`TacacsSecret` | `Secret` | The password to use when authenticating using Tacacs (Cisco ISE).
+`Timeout` | `Integer` | The timeout value used when establishing a connection to the remote host or sending/received data.
+`UserKey` | `Secret` | The private key to authenticate the service account, if using SSH key authentication instead of password authentication.
+`UseSsl` | `Boolean` | If true, use SSL when connecting to the remote host.
 
-The script will need to communicate status and results. For example, let’s take the `DiscoverAccounts operation`.  This could take a while, the script may want to report back progress. This is accomplished by using the status command (see example script). The script will need to supply data on the accounts that it has discovered. This can be done with the `WriteDiscoveredAccount` command. `WriteDiscoveredAccount`, `WriteResponseObject`, `WriteDiscoveredService` and `WriteDiscoveredSshKey` are commands that store data that can then be retrieved by the calling entity. Lastly, the script will need to indicate whether it succeeded of failed in its execution of the designated operation. The script does this with the return value supplied by the operation. A return of true indicates that the operation succeeded. Anything else is deemed a failure. A script may also `Throw` an exception to stop execution immediately, and report an error for the operation.
+The script can communicate with the remote host by calling any of the scriptable [Commands](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Command-Reference). 
+
+The script can communicate status by calling the status command (see example script). For operations that may take a long time, e.g. the `DiscoverAccounts operation`, you may want to report progress at intervals using the status command. 
+
+ For discovery operations, the script will need to report the data that it has discovered. This can be done with the `WriteDiscoveredAccount`, `WriteResponseObject`, `WriteDiscoveredService` and `WriteDiscoveredSshKey` commands.  These commands store data that can then be retrieved by the calling entity (ie. Safeguard).    
+
+Lastly, the script will need to indicate whether it succeeded of failed in its execution of the designated operation. The script does this with the return value supplied by the operation. A return of true indicates that the operation succeeded. Anything else is deemed a failure. A script may also `Throw` an exception to stop execution immediately, and report an error for the operation.
 
 
 
