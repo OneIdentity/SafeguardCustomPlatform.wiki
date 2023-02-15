@@ -2,9 +2,9 @@ Create a new HTTP request object.
 
 **Parameters**
 
-Parameter Name | Description | Required
------------- | ------------- | ----
-ObjectName | The name of the variable to create or update with the new HTTP request object | Yes
+Parameter Name | Description | Type|Expression/Variable|Required
+------------ | ------------- | ----|---|---|
+ObjectName | The name of the variable to create or update with the new HTTP request object | String|Not Permitted|Yes
 
 **Example:**
 
