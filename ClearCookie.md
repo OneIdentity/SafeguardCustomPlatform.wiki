@@ -2,11 +2,11 @@ Remove a cookie from the cookie storage to eliminate it from future HTTP request
 
 **Parameters**
 
-Parameter Name | Description | Type |Required
------------- | ------------- | ---- | -------
-Name | The name of the cookie to remove | String | Yes
-Domain | The domain of the cookie to remove | String | Yes
-Path | The path of the cookie to remove; defaults to / |String | No
+Parameter Name | Description | Type |Expression/Variable|Required
+------------ | ------------- | ---- | -------|-------------
+Name | The name of the cookie to remove | String | Permitted|Yes
+Domain | The domain of the cookie to remove | String | Permitted|Yes
+Path | The path of the cookie to remove; defaults to / |String |Permitted| No
 
 
 **Example:**
@@ -21,6 +21,17 @@ Path | The path of the cookie to remove; defaults to / |String | No
 }
 ```
 
+**Example: using variables:**
+
+```
+{
+    "ClearCookie": {
+        "Name": "%{ Cooke1 }%",
+        "Domain": "%{ SearchDomain }%",
+        "Path": "%{ SelectedPath }%"
+    }
+}
+```
 **Compatibility**
 
 This command was introduced in Safeguard 2.8
