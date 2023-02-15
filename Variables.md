@@ -10,6 +10,9 @@ Variables that have the prefix Global: when created will also be global in scope
 ***Local:***
 All other created variables will be local in scope. Scope is defined by what is contained in the 'Do' Blocks. Lower level 'Do' Blocks can see the variables defined in higher level 'Do' blocks back up to the function boundary. Higher level 'Do' Blocks cannot see the variables defined in lower level 'Do' blocks. An attempt to access a variable that is out of scope will result in an error when the operation is run.
 
+# Variable Naming
+A variable name can only contain letters, numbers or underscore character. It cannot begin with a number. 
+
 # String Variable Substitution
 
 The %identifier% pattern is called a "variable substitution pattern", and as the name suggests it is literally substituting the values of variables in to a string.   
