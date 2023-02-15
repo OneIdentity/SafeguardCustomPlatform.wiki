@@ -3,11 +3,11 @@ The variable can be a simple (e.g. string) or complex object type: the type is d
 
 **Parameters**
 
-Parameter Name | Description | Required
------------- | ------------- | ----
-Name | The string used to identify the variable | Yes
-Value | The value of assign to the variable | No
-IsSecret| Use this to suppress logging if the variable might contain sensative data. Defaults to false. | No
+Parameter Name | Description | Type|Expression/Variable|Required
+------------ | ------------- | ----|--|--|
+Name | The string used to identify the variable | String|Not Permitted|Yes
+Value | The value of assign to the variable | Any|Permitted| No
+IsSecret| Use this to suppress logging if the variable might contain sensative data. Defaults to false. | Boolean|Not Permitted| No
 
 
 **Example:**
