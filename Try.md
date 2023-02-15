@@ -2,11 +2,11 @@ A try block is used to encapsulate commands. If any command throws within that t
 
 **Parameters**
 
-Parameter Name | Description | Required
------------- | ------------- | ----
-Do | The Do block encapsulates the commands we want in the Try block. | Yes
-Catch | Contains the commands that will be executed if anything in the Do block throws. | No
-Finally | Contains the commands that will be executed regardless of any throws. | No
+Parameter Name | Description | Type|Expression/Variable|Required
+------------ | ------------- | -----|-------------|--|
+Do     | The Do block encapsulates the commands we want in the Try block. |Do Block|n/a| Yes
+Catch | Contains the commands that will be executed if anything in the Do block throws.  |Do Block|n/a| No
+Finally | Contains the commands that will be executed regardless of any throws.  |Do Block|n/a| No
 
 
 _Variable Exception will exist when you are in your catch block. Its value will be either the value of throw or it will be a sting if initiated from a component._
