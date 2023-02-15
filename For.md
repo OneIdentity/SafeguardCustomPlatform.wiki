@@ -2,13 +2,13 @@ Create a for loop.
 
 **Parameters**
 
-Parameter Name | Description | Required
------------- | ------------- | ----
-End | increment or decrement part | No
-Body | The block to be executes in the loop | Yes
-Condition |The condition is a boolean expression which will return either true or false | No
-Before | variable initialization | No
-MaxIterations| Limit the maximum iterations of the loop. Added in v7.2  | No
+Parameter Name | Description | Type|Expression/Variable|Required
+------------ | ------------- | ----|---|--|
+End | increment or decrement part | Expression|Expression|No
+Body | The block to be executes in the loop | Do Block|n/a|Yes
+Condition |The condition is a boolean expression which will return either true or false | Boolean|Expression|No
+Before | variable initialization | Expression|Expression|No
+MaxIterations| Limit the maximum iterations of the loop. Added in v7.2  | Integer|Permitted|No
 
 **Example:**
 
