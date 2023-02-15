@@ -8,6 +8,7 @@ DelimiterChars | A character array that indicates the delimiter(s) | No
 Source | The string or variable containing a string to be split | Yes
 ResultVariableName | The name of the variable to receive the results | Yes
 IsSecret| Use this to suppress logging if the variable might contain sensative data. Defaults to false. | No
+RemoveEmptyEntries|If true, remove any empty entries from the result:No
 
 **Example:**
 
@@ -16,7 +17,8 @@ IsSecret| Use this to suppress logging if the variable might contain sensative d
   "Split": {
     "DelimiterChars": [ "." ],
     "Source": "%Address%",
-    "ResultVariableName": "SplitAddress"
+    "ResultVariableName": "SplitAddress",
+    "RemoveEmptyEntries": true
   }
 },
 {
