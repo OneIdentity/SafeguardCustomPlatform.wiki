@@ -1,10 +1,10 @@
-A comment in the script. This command does not do anything. It exists to allow comments in the script.
+A comment in the script. This command does not do anything. It exists to allow comments in the script, so any variables in the Text will not be resolved.
 
 **Parameters**
 
-Parameter Name | Description | Required
------------- | ------------- | ----
-Text | the text of the comment | Yes
+Parameter Name | Description | Type| Required
+------------ | ------------- | ----| -------
+Text | the text of the comment | String| Yes
 
 
 **Example:**
