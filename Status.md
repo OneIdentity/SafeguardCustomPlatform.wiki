@@ -2,19 +2,19 @@ Publish a progress status message via the framework.
 
 **Parameters**
 
-Parameter Name | Data Type | Description | Required
------------- | ---------- | ------------- | ----
-Type | Enum (StatusType) | The high level status type (See list below) | Yes
-Percent | Integer | An approximate indication of progress as a percentage | Yes
-Message | Message object (see below) | The message to publish | Yes
+Parameter Name | Description | Type|Expression/Variable|Required
+------------ | ------------- | ----|--|--|
+Type | The high level status type (See list below) | Enum (StatusType)|Not Permitted|Yes
+Percent |  approximate indication of progress as a percentage | Integer|Not Permitted| Yes
+Message | The message to publish | Message object|n/a| Yes
 
 
 **Message Object**
 
-Parameter Name | Data Type | Description | Required
------------- | ---------- | ------------- | ----
-Name | Enum (MessageId)	 | The symbolic name that represents a status message int the status string resource (See table below) | Yes
-Parameters | Array of strings | Parameters used to format the message identified by Name | Dependent on the content of the message
+Parameter Name | Description | Type|Expression/Variable|Required
+------------  | ------------- | ----|--|--|
+Name |The symbolic name that represents a status message int the status string resource (See table below) | Enum (MessageId)|Not Permitted|Yes
+Parameters | Parameters used to format the message identified by Name | Dependent on the content of the message| Array|n/a|No
 
 
 
