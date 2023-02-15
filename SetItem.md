@@ -1,6 +1,5 @@
 Create or update a variable and its value.   
-The variable can be a simple (e.g. string) or complex object type: the type is determined by the value assigned to the variable. For more information about defining and accessing variables, see [Variables](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/_new)
-
+The variable can be a simple (e.g. string) or complex object type: the type is determined by the value assigned to the variable. For more information about defining and accessing variables, see [Variables](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Variables)
 
 **Parameters**
 
