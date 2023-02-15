@@ -16,7 +16,16 @@ ResultVariable | The variable to create or update with a boolean result of the c
   "ComparePasswordHash": {
     "Password": "PasswordToHashAndCompare",
     "SaltedHash": "RemoteHash",
-    "ResultVariable": "HashResult"
+    "ResultVariable": "PasswordMatches"
   }
+},
+{
+    "Condition": {   
+       "If": "PasswordMatches",
+       "Then": {
+          :
+          :
+       } 
+    }
 }
 ```
