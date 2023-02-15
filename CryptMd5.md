@@ -2,10 +2,10 @@ Encrypt the selected string using CryptSharp Md5.
 
 **Parameters**
 
-Parameter Name | Description | Required
------------- | ------------- | ----
-Source| The string to encrypt | Yes
-ResultVariable| The variable name that will contain the encrypted value | Yes
+Parameter Name | Description | Type|Expression/Variable|Required
+------------ | ------------- | ----|---|---
+Source| The string to encrypt | String|Permitted|Yes
+ResultVariable| The variable name that will contain the encrypted value |String|Not Permitted|Yes
 
 
 **Example:**
