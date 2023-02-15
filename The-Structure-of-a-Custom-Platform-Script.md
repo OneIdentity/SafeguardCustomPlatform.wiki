@@ -152,4 +152,4 @@ The arrays named "Do" in functions and operation handlers are used to describe t
     }
 
 A complete list of the available commands, and their properties, can be found in the [Command Reference](Command-Reference).
-A description of how variables are defined and accessed can be found in the [Variable Reference](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/_new))
+A description of how variables are defined and accessed can be found in the [Variable Reference](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Variables)
