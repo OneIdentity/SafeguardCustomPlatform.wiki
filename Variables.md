@@ -1,25 +1,53 @@
+# Variable Types
+Variables are used throughout the platform script to manipulate data. Variables can be of any of the following types:
+| Data Type | Description |
+|------------|---------|
+| Boolean| A boolean value, true or false |
+| Integer| Any valid integer value |
+| Float| A floating-point value |
+| String| A string of characters |
+| Array| An array of values, of any type |
+| Object| A complex object |
+
 # Variable scoping
 
 ***Global:***
-All operation parameters defined for an operation are copied to variables in RSMS and are global in scope. Any operation parameter can be accessed anywhere in the script.
+Each operation parameter defined for an operation is copied to a variable in RSMS and is global in scope. Any operation parameter can be accessed anywhere in the script.
 
 Custom variables can be defined anywhere in a script, but the scope will depend on where the variable is defined.
 Any variable declared in the top level of an operation, such as CheckSystem, is global in scope, and can be accessed anywhere in the script. 
-Variables that have the prefix Global: when created will also be global in scope.
+Variables that have the prefix _Global:_ when created will also be global in scope, e.g.     
+`{ "SetItem":{"Name":"Global:Connectobject","Value":null}}`
 
 ***Local:***
-All other created variables will be local in scope. Scope is defined by what is contained in the 'Do' Blocks. Lower level 'Do' Blocks can see the variables defined in higher level 'Do' blocks back up to the function boundary. Higher level 'Do' Blocks cannot see the variables defined in lower level 'Do' blocks. An attempt to access a variable that is out of scope will result in an error when the operation is run.
+Unless created within the top level 'Do' block of an operation, a variable is local in scope. Scope is defined by what is contained in the 'Do' Blocks. Lower level 'Do' Blocks can see the variables defined in higher level 'Do' blocks back up to the function boundary. Higher level 'Do' Blocks cannot see the variables defined in lower level 'Do' blocks. An attempt to access a variable that is out of scope will result in an error when the operation is run.
 
 # Variable Naming
-A variable name can only contain letters, numbers or underscore character. It cannot begin with a number. 
+A variable name can only contain letters, numbers or underscore character. It cannot begin with a number.     
+`{ "SetItem":{"Name":"Variable_123","Value":null}}`
 
-# String Variable Substitution
+A variable can be made global in scope by prefixing its name with _Global:_  
+`{ "SetItem":{"Name":"Global:Variable_123","Value":null}}`
+
+# Resolving Variables
+
+ There are 2 methods available to resolve a variable to the corresponding value: _String Variable Substitution_ and _Inline Expressions_. Most command properties that accept a simple type will accept a hard-coded value, a variable substitution or an inline expression, e.g.     
+`{"SetItem":"Name":"Var1" : "a hard-coded string value" }}`     
+`{"SetItem":"Name":"Var1" : "%Address%"}}`    
+`{"SetItem":"Name":"Var1" : "%{ Address }%"}}` 
+
+A complex type (ie a Json object) can only be accessed using an inline expression, e.g. to access the 'Name' property of the 'MyObject' object:      
+`{"SetItem":"Name":"Var1" : "%{ MyObject.Name }%" }}`     
+
+**A small number of command properties can only accept hard-coded values, or expressions;  see the Command description for details.**
+
+## String Variable Substitution
 
 The %identifier% pattern is called a "variable substitution pattern", and as the name suggests it is literally substituting the values of variables in to a string.   
 Since it is a string operation, it will always return a string.   
-This pattern can only be used with variables of a simple type (e.g. string, int), and will always result in a string variable, regardless of the type of the variable substituted.
+**Note: This pattern can only be used with variables of a simple type (e.g. string, int), and will always result in a string variable, regardless of the type of the variable substituted. Do not use this method when accesing a complex type.**
 
-### Defaults:  
+### Default Value:  
 By default, if a string variable substitution resolves to a null or empty string, RSMS will throw an error. This is intentional, to avoid running an unintentional command as a result of resolving a missing or mistyped variable name.
 
 To change this behaviour, then the script must assign a default value when resolving the variable, using the syntax : %<name>::$<default>%, e.g.  %DelegationPrefix::$sudo% will set DelegationPrefix variable to 'sudo' if the DelegationPrefix operation paramaeter is empty or null.
@@ -60,9 +88,9 @@ This example will result in CopyOfFirstName having the string value "Bubba", or 
 ```
 This example will result in CopyOfAge having the string value "100", or the string value "0" if Age happens to be empty.
 
-# Inline Expressions
+## Inline Expressions
 
-The %{expr}% pattern marks an inline expression. This method of resolving variables is much more powerful and flexible than using variable substitution. 
+The _%{expr}%_ pattern marks an inline expression. This method of resolving variables is much more powerful and flexible than using variable substitution. 
 
 When the whole input is an expression the value resolves to the type and value of the expression result. 
 
@@ -90,3 +118,21 @@ When the pattern appears in the middle of the string the expression is resolved,
 }
 ```
 This example will result in index having the int value of 1 and the string "Index below limit True" will be logged.
+
+### Supported Inline Expressions
+Inline expressions must be valid C# expressions, but not all C# expressions are accepted by the resolver.
+The following are supported:
+|Description|Namespace| Type|
+|-|-----|-------|
+|Primitive Types| System |bool, byte, char, decimal, double, int, float, long, object, sbyte, short, string, uint, ulong, ushort|
+|Exceptions|System.Exceptions|Exception, OverflowException|
+|Misc Types| System| Math, Convert, Array, DateTime, DateTimeOffset, Delegate, Enum, EventArgs, ExpandoObject, TimeZoneInfo, Type|
+|Collections| System.Collections| ArrayList, Hashtable, IEnumerable|
+|Generic Collections|System.Collections.Generic|IEnumerable<>, Dictionary<,>, HashSet<>, List<>,Queue<>,Stack<>|
+|Linq Types| System.Linq.Expressions| Expression, Expression<>|
+|Linq operations| System.Linq|Enumerable, Queryable, IQueryable<>|
+|Text Operations| System.Text| Encoding, StringBuilder|
+|Regular Expression support|System.Text.RegularExpressions| Regex, Match, RegexOptions, Capture|
+|Tuples|System|Tuple, Tuple<>, Tuple<,>, Tuple<,,>, Tuple<,,,>, Tuple<,,,,>, Tuple<,,,,,>, Tuple<,,,,,,>, Tuple<,,,,,,,>
+
+
