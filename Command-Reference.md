@@ -10,6 +10,7 @@ Command | Description
 [Connect](Connect) | Connect to a remote host.
 [Disconnect](Disconnect) | Disconnect from a remote host.
 [DiscoverSshHostKey](DiscoverSshHostKey) | Gets the host key of a remote host.
+[CryptMd5](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/CryptMd5) | MD5 encrypt a string
 [Eval](Eval) | Evaluate/Execute an in-line expression.
 [ExecuteCommand](ExecuteCommand) | Execute a command on the remote host
 [ExtractFormData](ExtractFormData) | Extract form inputs from an HTML page
