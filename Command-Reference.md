@@ -41,4 +41,5 @@ Command | Description
 [Wait](Wait) | Pause execution of the script for the indicated number of seconds. 
 [WriteDiscoveredAccount](WriteDiscoveredAccount) | A mechanism for the script to return account discovery information to the client. 
 [WriteResponseObject](WriteResponseObject) | A mechanism for the script to return arbitrary data to the client. 
+[WriteDiscoveredService](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/WriteDiscoveredService)|A mechanism for the script to return service discovery information to the client. 
 [WriteDiscoveredSshKey](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/WriteDiscoveredSshKey) | A mechanism for the script to return discovered authorized key information to the client.
