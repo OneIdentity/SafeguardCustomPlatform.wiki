@@ -1,4 +1,4 @@
-Evaluate/Execute an in-line expression.
+Evaluate/Execute an in-line expression. The expression can be any valid C# expression.
 
 **Parameters**
 
