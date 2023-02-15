@@ -1,12 +1,13 @@
 Compare a password hash obtained from a remote system with a hash generated from a password locally.
+Note: the ResultVariable must be a valid variable name, and cannot itself be a variable : see [Variable Reference](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Variables)
 
 **Parameters**
 
-Parameter Name | Description | Required
------------- | ------------- | ----
-Password | The local password to hash and compare | Yes
-SaltedHash | The hash obtained from the remote system with which to compare the password | Yes
-ResultVariable | The variable to create or update with a boolean result of the comparison | No
+Parameter Name | Description | Type|Required
+------------ | ------------- | ----|--------
+Password | The local password to hash and compare | String|Yes
+SaltedHash | The hash obtained from the remote system with which to compare the password | String|Yes
+ResultVariable | The name of a variable to create or update with a boolean result of the comparison | String|No
 
 
 **Example:**
@@ -23,8 +24,9 @@ ResultVariable | The variable to create or update with a boolean result of the c
     "Condition": {   
        "If": "PasswordMatches",
        "Then": {
-          :
-          :
+          "Do":[
+              { "Comment" : { "Text" : "The password matched" }}
+          ]
        } 
     }
 }
