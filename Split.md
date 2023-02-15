@@ -2,13 +2,13 @@ Splits the string contents of a variable or a string into substrings based on th
 
 **Parameters**
 
-Parameter Name | Description | Required
------------- | ------------- | ----
-DelimiterChars | A character array that indicates the delimiter(s) | No
-Source | The string or variable containing a string to be split | Yes
-ResultVariableName | The name of the variable to receive the results | Yes
-IsSecret| Use this to suppress logging if the variable might contain sensative data. Defaults to false. | No
-RemoveEmptyEntries|If true, remove any empty entries from the result:No
+Parameter Name | Description | Type|Expression/Variable|Required
+------------ | ------------- | ----|--|--|
+DelimiterChars | A character array that indicates the delimiter(s) | Array|Not Permitted|No
+Source | The string or variable containing a string to be split | String|Permitted|Yes
+ResultVariableName | The name of the variable to receive the results | String| Not Permitted|Yes
+IsSecret| Use this to suppress logging if the variable might contain sensitive data. Defaults to false. |Boolean|Not Permitted| No
+RemoveEmptyEntries|If true, remove any empty entries from the result|Boolean|Not Permitted|No
 
 **Example:**
 
