@@ -2,19 +2,19 @@ Publish a progress status message via the framework.
 
 **Parameters**
 
-Parameter Name | Description | Type|Expression/Variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
-Type | The high level status type (See list below) | Enum (StatusType)|Not Permitted|Yes
-Percent |  approximate indication of progress as a percentage | Integer|Not Permitted| Yes
-Message | The message to publish | Message object|n/a| Yes
+Type | The high level status type (See list below) | string| Enum (StatusType)|Yes
+Percent |  approximate indication of progress as a percentage | Integer|Integer| Yes
+Message | The message to publish |object| Message object|n/a| Yes
 
 
 **Message Object**
 
-Parameter Name | Description | Type|Expression/Variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------  | ------------- | ----|--|--|
-Name |The symbolic name that represents a status message int the status string resource (See table below) | Enum (MessageId)|Not Permitted|Yes
-Parameters | Parameters used to format the message identified by Name | Dependent on the content of the message| Array|n/a|No
+Name |The symbolic name that represents a status message int the status string resource (See table below) | String|Enum (MessageId)|Yes
+Parameters | Parameters used to format the message identified by Name. see the message list for expected parameters| Array|Array|No
 
 
 
@@ -47,6 +47,7 @@ Parameters | Parameters used to format the message identified by Name | Dependen
 * ServiceRestartFailure
 * TaskChangePasswordSuccess
 * TaskChangePasswordFailure
+* AuthorizedKeyMismatch
 * Discovering
 
 
@@ -58,14 +59,20 @@ AccessRestricted | Password cannot be changed because access to account {0} is c
 AccountHasLoginApprovalsEnabled | Unable to continue with task as Login Approvals is enabled for account {0}. | {0} = Asset name
 AccountLocked | Password cannot be changed because account {0} is currently locked. | {0} = Name of account
 AccountLoginFailed | Unable to log in to the asset using account {0}. | {0} = Account Name
+AccountLoginFailedWithReason|Unable to log in to the asset using account {0} with error {1}.|{0} = Account Name, {1} = Server failure message
 AccountModeDisableFailed | Failed suspending account {0}. | {0} = Name of account
+AccountModeDisableFailedWithReason|Failed suspending account {0}: {1}|{0} = Name of account, {1} = Reason
 AccountModeEnableFailed | Failed restoring account {0}. | {0} = Name of account
+AccountModeEnableFailedWithReason|Failed restoring account {0}: {1}|{0} = Name of account, {1} = Reason
 AccountModeSetToDisabled | Suspended account {0}. | {0} = Name of account
 AccountModeSetToEnabled | Restored account {0}. | {0} = Name of account
 AccountNotFound | Account {0} not found, or is suspended. | {0} = Account Name
 AccountNotFoundOnly | Account {0} not found. | {0} = Name of account
 AccountPasswordIsExpired | Password for account {0} is expired. | {0} = Account Name
 AccountVerificationRequested | Password for account {0} cannot be changed because additional account verification was requested: {1}. | {0} = Name of account, {1} = VerificationType
+ADAccountRequired|Asset {0} is a Domain controller. A domain account is required to manage this asset.|{0} = Asset name
+AdminAccessRequired|The service account must be a member of the local 'ERS Admin' or 'Super Admin' group on this asset.|
+AdminUserWarning|The service account should be a internal ISE user or an AD user that is a member of the local 'ERS Admin' group on the asset, otherwise the service account password cannot be rotated.|
 AssetConnected | Connected to asset {0}. | {0} = Asset name
 AssetConnectedWithAddress | Connected to asset {0} ({1}). | {0} = Asset name, {1} = Address
 AssetConnectFailed | Connecting to asset {0} failed. | {0} = Asset name
@@ -84,8 +91,21 @@ AssetNameLookupFailed | Asset name lookup from address {0} failed. | {0} = Asset
 AssetReturnedCountServices | Asset returned {0} services. | {0} = Asset name or address
 AssetTestingConnection | Testing connection to asset {0}. | {0} = Asset name
 AssetTestingConnectionWithAddress | Testing connection to asset {0} using address {1}. | {0} = Asset name, {1} = Address
+AuthFileNone|The authorized keys file option is disabled for account {0} on asset {1}.|{0} = Name of account, {1} = Name of asset
+AuthKeyCommand| SSH Server on asset {0} is configured to run the authorized key command {1} as account {2}.|{0} = Name of asset, {1} = command name, {2} = Name of account
+AuthKeyCommandFailed|The AuthorizedKeysCommand {0} failed on asset {1}. |{0} = Command, {1} = Name of asset
+AuthKeyFileInvalidOwner|Warning: The authorized keys file (or an element in the path) has invalid ownership: {0}. |{0} = filename
+AuthKeyFileInvalidPerm|Warning: The authorized keys file (or an element in the path) has invalid permission: {0}.|{0} = filename
+AuthorizedKeyNotFound|Authorized key not found for account {0} on asset {1}|{0} = Name of the accout, {1} = Name of the Asset
+CannotAccessHomeDir|The home directory for user {0} does not exist, or the service account does not have permission to access it. |{0} = Account Name
 CannotFindUserHomeDirectory | Could not find home directory for user {0}. | {0} = Account name
+CantConnectTacacs| Cannot connect to Tacacs to verify the account password. Please check that TACACs is correctly configured on this asset.|
+ChangeFailedOpenTransaction|Unable to change account {0} due to open transaction.|{0} = Account name
+ChangeSshKeyFail|Unable to change SSH key for account {0} on asset {1} due to an error.|{0} = Name of account, {1} = Name of asset
 ChangingPassword | Changing password for account {0}. | {0} = Account name
+ChangingSshKey|Changing SSH key for account {0} on asset {1}.|{0} = Account name, {1} = Asset name
+CheckHostKey|Checking host key on asset {0}.|{0} = Name of asset
+CheckHostKeyFail|Unable to check SSH host key on asset {0} due to an error.|{0} = Name of asset
 CheckingSshServerConfig | Checking SSH configuration from file: {0}. | {0} = SSH Server Configuration File Path
 CommitFailed | Failed to commit the changes to the authorized key store. | 
 ConfigureSshType | Configuring Key for {0} SSH Server. | {0} = SSH Server Type
