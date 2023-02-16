@@ -12,25 +12,25 @@ This command was introduced in Safeguard 2.11
 
 **Parameters**    
 
-Parameter Name	        |Description	                             |Type|Expression/Variable|Required
+Parameter Name	        |Description	                             |Type|Resolved Type|Required
 ------------------------|--------------------------------------------|----|-------------------|---|
-ConnectionObjectName|The variable name that identifies the connection|String|Permitted|Yes
-NetworkAddress|The network address of the target host|String|Permitted|Yes
-Port|Optional Port number. If not specified, the default SSH port will be used|Integer|Permitted |No
-Login|The login name to use for the connection|String|Permitted|Yes
-Password|The login password to use for the connection, if password authentication is required|String|Permitted |No
-UserKey|The user's public key to authenticate, if SSH key authentication is required|String|Permitted|No
-HostKey|The host key for host|String|Permitted|No
-CheckHostKey|If true, compare the host key with the one provided by the remote server|Boolean|Permitted|No
-AutoAdjustCiphers|Adjust or not the list of Ciphers when connecting to the SSH server (deprecated in 6.13)|Boolean|Not Permitted|No
-Timeout|Optional Timeout. If not specified, the default SSH timeout will be used|Integer|Permitted  |No
-SoftwareVersionVariableName|Variable that will be used to report the remote server’s software name and version, if the remote server provides this information|String|Not Permitted|No
-ReuseConnection|If true, then the open connection identified by ConnectionObjectname will be reused. If false, then a new connection will be opened reusing the previous connection parameters|Boolean|Permitted|No
-Command|The command to run on this connection|String|Permitted|Yes
-BufferName|The name of the variable to contain the output from the command|String|Permitted|Yes
-CommandContainsSecret|If true, the command contains sensitive information and should not be logged|Boolean|Permitted|No
-OutputContainsSecret|If true, the output from the command may contain sensitive information and should not be logged|Boolean|Permitted|No
-SuppressExceptions| If true, do not throw an exception if the executing command returns stderr data|Boolean|Permitted|No (default false)  
+ConnectionObjectName|The variable name that identifies the connection|Value|String|Yes
+NetworkAddress|The network address of the target host|Value|String|Yes
+Port|Optional Port number. If not specified, the default SSH port will be used|Value|Integer|No
+Login|The login name to use for the connection|Value|String|Yes
+Password|The login password to use for the connection, if password authentication is required|Value|String|No
+UserKey|The user's public key to authenticate, if SSH key authentication is required|Value|String|No
+HostKey|The host key for host|Value|String|No
+CheckHostKey|If true, compare the host key with the one provided by the remote server|Value|Boolean|No
+AutoAdjustCiphers|Adjust or not the list of Ciphers when connecting to the SSH server (deprecated in 6.13)|Boolean|Boolean|No
+Timeout|Optional Timeout. If not specified, the default SSH timeout will be used|Value|Integer|No
+SoftwareVersionVariableName|Variable that will be used to report the remote server’s software name and version, if the remote server provides this information|String|String|No
+ReuseConnection|If true, then the open connection identified by ConnectionObjectname will be reused. If false, then a new connection will be opened reusing the previous connection parameters|Value|Boolean|No
+Command|The command to run on this connection|Value|String|Yes
+BufferName|The name of the variable to contain the output from the command|Value|String|Yes
+CommandContainsSecret|If true, the command contains sensitive information and should not be logged|Value|Boolean|No
+OutputContainsSecret|If true, the output from the command may contain sensitive information and should not be logged|Value|Boolean|No
+SuppressExceptions| If true, do not throw an exception if the executing command returns stderr data|Value|Boolean|No (default false)  
 
 **Example**     
 Run a sequence of 2 commands using the same connection     
