@@ -1,13 +1,13 @@
 # Variable Types
 Variables are used throughout the platform script to manipulate data. Variables can be of any of the following types:
-| Data Type | Description |
-|------------|---------|
-| Boolean| A boolean value, true or false |
-| Integer| Any valid integer value |
-| Float| A floating-point value |
-| String| A string of characters |
-| Array| An array of values, of any type |
-| Object| A complex object |
+| Data Type | Description |Example
+|------------|---------|---|
+| Boolean| A boolean value, true or false|`{ "SetItem" : { "Name" : "var", "Value" : true }}`
+| Integer| Any valid integer value |`{ "SetItem" : { "Name" : "var", "Value" : 999}}`
+| Float| A floating-point value |`{ "SetItem" : { "Name" : "var", "Value" : 9.99}}`
+| String| A string of characters |`{ "SetItem" : { "Name" : "var", "Value" : "a \"quoted\" string "}}`
+| Array| An array of values, of any type |`{ "SetItem" : { "Name" : "var", "Value" : [ "one", "two", "three" ] }}`
+| Object| A complex object |`{ "SetItem" : { "Name" : "var", "Value" : { "value1" : 1, "value2" : "str2", "value3" : true }}}`
 
 # Variable scoping
 
@@ -31,15 +31,11 @@ A variable can be made global in scope by prefixing its name with _Global:_
 
 # Resolving Variables
 
- There are 2 methods available to resolve a variable to the corresponding value: _String Variable Substitution_ and _Inline Expressions_. Most command properties that accept a simple type will accept a hard-coded value, a variable substitution or an inline expression, e.g.     
-`{"SetItem":"Name":"Var1" : "a hard-coded string value" }}`     
-`{"SetItem":"Name":"Var1" : "%Address%"}}`    
-`{"SetItem":"Name":"Var1" : "%{ Address }%"}}` 
+There are 2 methods available to resolve a variable to the corresponding value: _String Variable Substitution_ and _Inline Expressions_.    
 
-A complex type (ie a Json object) can only be accessed using an inline expression, e.g. to access the 'Name' property of the 'MyObject' object:      
-`{"SetItem":"Name":"Var1" : "%{ MyObject.Name }%" }}`     
+Most command parameters that are of type Value will accept a hard-coded value: `"a hard-coded \"string\" value"`, a variable substitution: `"%Address%"` or an inline expression `"%{ Address }%"`     
 
-**A small number of command properties can only accept hard-coded values, or expressions;  see the Command description for details.**
+A variable of a complex type (e.g  a Json object) can only be accessed using an inline expression: `"%{ MyObject.Name }%"`     
 
 ## String Variable Substitution
 
