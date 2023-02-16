@@ -2,30 +2,30 @@ Define the authentication method to use with an HTTP request
 
 **Parameters**
 
-Parameter Name | Description | Type|Expression/Variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|---|---|
-RequestObjectName| The name of the Request object to apply the authentication method |String|Not Permitted| Yes
-Type| The type of authentication. Valid values are:  _Basic _and _Digest_ |String|Not Permitted| Yes
-Credentials| The values to provide for the selected authentication  |object|n/a| Yes
+RequestObjectName| The name of the Request object to apply the authentication method |String|String| Yes
+Type| The type of authentication. Valid values are:  _Basic_ and _Digest_ |String|String| Yes
+Credentials| The values to provide for the selected authentication  |Value|object| Yes
 
 
 **Credentials**
 
 For Basic authentication:
 
-Property Name | Description | Type|Expression/Variable|Required
+Property Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
-Login| The name of the account | String|Permitted|Yes
-Password| Password of the account | String|Permitted| Yes
+Login| The name of the account |Value| String|Yes
+Password| Password of the account |Value| String| Yes
 
 For Digest authentication:
 
-Property Name | Description | Type|Expression/Variable|Required
+Property Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--
-Login| The name of the account | String|Permitted| Yes
-Password| Password of the account | String|Permitted| Yes
-Uri| Uri associated with authentication | String|Permitted| Yes
-Domain| Domain associated with authentication | String|Permitted| No
+Login| The name of the account|Value | String| Yes
+Password| Password of the account|Value | String| Yes
+Uri| Uri associated with authentication|Value | String| Yes
+Domain| Domain associated with authentication|Value | String| No
 
 
 **Examples:**
