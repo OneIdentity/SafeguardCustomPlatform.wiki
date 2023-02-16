@@ -2,9 +2,9 @@ Write a message to the operation debug log.
 
 **Parameters**
 
-Parameter Name | Description | Type|Expression/Variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|---|
-Text | The content to be logged | String|Permitted|No
+Text | The content to be logged|Value | String|No
 
 **Example:**
 
