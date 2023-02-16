@@ -2,11 +2,11 @@ This switch statement allows the contents of a variable to be tested for a match
 
 **Parameters**
 
-Parameter Name | Description | Type|Expression/Variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
-MatchValue | A string or variable whose contents is used in the cases evaluation for match | Any|Permitted|Yes
-Cases | An array of CaseBlocks. | Array|n/a|Yes
-DefaultCase | The case block that contains the commands to be executed if there is no match | Do Block|n/a|No
+MatchValue | A string or variable whose contents is used in the cases evaluation for match  |Value| Any|Yes
+Cases | An array of CaseBlocks.  |Array| Array|Yes
+DefaultCase | The case block that contains the commands to be executed if there is no match  |Do Block| Do Block|No
 
 _The case blocks are evaluated in order and the first one whose CaseValue matches the MatchValue is executed as the match. A CaseBlock contains a CaseValue and an associated DoBlock that contains the commands to be executed. The CaseValue must evaluate to a string or a regular expression._
 
