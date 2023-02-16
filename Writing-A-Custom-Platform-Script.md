@@ -36,7 +36,9 @@ Within the script, each operation defines what information it expects by definin
 * `Required` – Whether this parameter is required (optional, default true.)
 * `DefaultValue` – if this parameter is not supplied use the indicated value. (Only usable for parameters that are not required)
 
-Safeguard invokes these operations with the needed data passed in as parameters. The following list shows the reserved parameters that can be used to facilitate communication between Safeguard and the custom platform engine. These reserved parameters have fixed data types. The data types for these reserved parameters are validated as part script validation during upload. The intent of these fixed parameter names and types is to allow scripts to communicate what data they need in a way that Safeguard can understand. Each of these have a specific meaning to Safeguard. For example. If a script uses the parameter named `FuncUserName` as a parameter to an operation, it is saying, give me the user name for the service account on the remote host.
+Safeguard invokes these operations with the needed data passed in as parameters. The following list shows the reserved parameters that can be used to facilitate communication between Safeguard and the custom platform engine. These reserved parameters have fixed data types. The data types for these reserved parameters are validated as part script validation during upload. The intent of these fixed parameter names and types is to allow scripts to communicate what data they need in a way that Safeguard can understand. Each of these have a specific meaning to Safeguard. For example. If a script uses the parameter named `FuncUserName` as a parameter to an operation, it is saying, give me the user name for the service account on the remote host.     
+
+In addition to these reserved parameters, any number of custom parameters can also be defined for an operation, and managed from Safeguard.
 
 **Name** | **Type** | **Notes**
 ------------ | ------------- | ---------------
@@ -79,13 +81,16 @@ Safeguard invokes these operations with the needed data passed in as parameters.
 `UserKey` | `Secret` | The private key to authenticate the service account, if using SSH key authentication instead of password authentication.
 `UseSsl` | `Boolean` | If true, use SSL when connecting to the remote host.
 
-The script can communicate with the remote host by calling any of the scriptable [Commands](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Command-Reference). 
+The script can use variables to gather information from a remote host [Variable Reference](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Variables)
 
-The script can communicate status by calling the status command (see example script). For operations that may take a long time, e.g. the `DiscoverAccounts operation`, you may want to report progress at intervals using the status command. 
+The script consists of a number of commands that can be used to communicate with the remote host and manipulate data [Commands](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Command-Reference). 
 
- For discovery operations, the script will need to report the data that it has discovered. This can be done with the `WriteDiscoveredAccount`, `WriteResponseObject`, `WriteDiscoveredService` and `WriteDiscoveredSshKey` commands.  These commands store data that can then be retrieved by the calling entity (ie. Safeguard).    
+The script can communicate status to the caller (ie Safeguard) by calling the status command [Status Command](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Status). For operations that may take a long time, e.g. the `DiscoverAccounts operation`, you may want to report progress at intervals using the status command. 
 
-Lastly, the script will need to indicate whether it succeeded of failed in its execution of the designated operation. The script does this with the return value supplied by the operation. A return of true indicates that the operation succeeded. Anything else is deemed a failure. A script may also `Throw` an exception to stop execution immediately, and report an error for the operation.
+For discovery operations, the script will need to report the data that it has discovered. This can be done with the [WriteDiscoveredAccount](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/WriteDiscoveredAccount), [WriteResponseData](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/WriteResponseObject), [WriteDiscoveredService](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/WriteDiscoveredService) and [WriteDiscoveredSshKey](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/WriteDiscoveredSshKey) commands.  These commands store data that can then be retrieved by the calling entity (ie. Safeguard).    
+
+Lastly, the script will need to indicate whether it succeeded or failed in its execution of the designated operation. 
+The script does this with the return value supplied by the operation. Each operation should return a boolean value; a return of true indicates that the operation succeeded, anything else is deemed a failure. A script may also `Throw` an exception to stop execution immediately, and report an error for the operation.
 
 
 
