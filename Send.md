@@ -2,12 +2,12 @@ Send data via SSH or TN3270 to a remote machine.
 
 **Parameters**
 
-Parameter Name | Description | Type|Expression/Variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
-ConnectionObjectName | The string that identifies which connection to send the data on | String|Not Permitted|Yes
-Buffer | The variable that contains the content that is to be sent |String|Permitted| No
-ContainsSecret | If true, suppress logging what was sent. Defaults to false. |Boolean|Not Permitted| No
-EndOfDataSuffix | An optional string to append when sending data (the default for SSH is the \n character. Added in v6.13|String|Permitted| No
+ConnectionObjectName | The name of the variable created by the Connect command|String | String|Yes
+Buffer | The variable that contains the content that is to be sent |Value|String| No
+ContainsSecret | If true, suppress logging what was sent. Defaults to false. |Boolean|Boolean| No
+EndOfDataSuffix | An optional string to append when sending data (the default for SSH is the \n character. Added in v6.13 |Value|String| No
 
 
 **Example:**
