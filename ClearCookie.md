@@ -2,11 +2,11 @@ Remove a cookie from the cookie storage to eliminate it from future HTTP request
 
 **Parameters**
 
-Parameter Name | Description | Type |Expression/Variable|Required
+Parameter Name | Description | Type |Resolved Type|Required
 ------------ | ------------- | ---- | -------|-------------
-Name | The name of the cookie to remove | String | Permitted|Yes
-Domain | The domain of the cookie to remove | String | Permitted|Yes
-Path | The path of the cookie to remove; defaults to / |String |Permitted| No
+Name | The name of the cookie to remove | Value |String |Yes
+Domain | The domain of the cookie to remove | Value|String |Yes
+Path | The path of the cookie to remove; defaults to / |Value|String| No
 
 
 **Example:**
