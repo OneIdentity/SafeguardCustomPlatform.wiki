@@ -2,13 +2,13 @@ Set the value of a named form input.
 
 **Parameters**
 
-Parameter Name | Description | Type|Expression/Variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
-FormObjectName | The name form object |String|Not Permitted| Yes
-CreateForm | Whether to create or update a form, see below for values; defaults to CreateIfNotFound | String|Not Permitted|No
-InputName | The name of the input to set or modify in he form | String|Not Permitted| Yes
-Value | The new value of the named input | String|Permitted| Yes
-IsSecret | Indicates that the value is a secret and should not be logged| Boolean|Permitted|No
+FormObjectName | The name form object |Value|String| Yes
+CreateForm | Whether to create or update a form, see below for values; defaults to CreateIfNotFound | String|String|No
+InputName | The name of the input to set or modify in he form | String|String| Yes
+Value | The new value of the named input |Value | String| Yes
+IsSecret | Indicates that the value is a secret and should not be logged | Boolean|Boolean|No
 
 **CreateForm Values**
 
