@@ -1,4 +1,4 @@
-Send data via SSH or TN3270 to a remote machine.
+Send data via SSH Telnet or TN3270 during an interactive session with remote machine.
 
 **Parameters**
 
