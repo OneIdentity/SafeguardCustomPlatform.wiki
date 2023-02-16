@@ -1,12 +1,12 @@
 A mechanism for the script to return authorized key discovery information to the client.   
 This should be called for each authorized key discovered for the account on the remote host.  
 
-Parameter Name | Description | Type|Expression/Variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ---- | -------|----
-SshKey| The public key string | String|Permitted|Yes
-KeyType| The public key type| String|Permitted|Yes
-Comment| The public key comment | String|Permitted|No
-Options| The public key options | String|Permitted|No
+SshKey| The public key string | Array| String|Yes
+KeyType| The public key type|Array|  String|Yes
+Comment| The public key comment | Array| String|No
+Options| The public key options | Array| String|No
 
 
 
