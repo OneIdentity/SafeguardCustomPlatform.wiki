@@ -2,9 +2,9 @@ A comment in the script. This command does not do anything. It exists to allow c
 
 **Parameters**
 
-Parameter Name | Description | Type| Expression/Variable|Required
+Parameter Name | Description | Type| Resolved Type|Required
 ------------ | ------------- | ----| -------|---------
-Text | the text of the comment | String|Not Permitted| Yes
+Text | the text of the comment | String|String| Yes
 
 
 **Example:**
