@@ -1,4 +1,4 @@
-Disconnect from a remote host.
+Disconnect an SSH, Telnet or Tn3270 connection from a remote host.
 
 **Parameters**
 
