@@ -1,4 +1,4 @@
-Receive data via SSH or TN3270 from a remote machine.
+Receive data via SSH or TN3270 during an interactive session with a remote machine.
 
 **Parameters**
 
