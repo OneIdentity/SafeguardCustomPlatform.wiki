@@ -2,9 +2,9 @@ Evaluate/Execute an in-line expression. The expression can be any valid C# inlin
 
 **Parameters**
 
-Parameter Name | Description | Type|Expression/Variabls|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
-Expression| The expression to evaluate. The _%{}%_ markers are not required since this can only accept an expression. |Expression |Expression only|Yes
+Expression| The expression to evaluate. The _%{}%_ markers are not required since this can only accept an expression. |Value|n/a|Yes
 
 **Example: add an object to a list of discovered groups**
 ```
