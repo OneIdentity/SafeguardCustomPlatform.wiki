@@ -2,9 +2,9 @@ The throw command logs the associated message and bubbles execution up to a try 
 
 **Parameters**
 
-Parameter Name | Description | Type|Expression/Variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
-Value | A message to indicate what the problem was. It will be logged. | String|Permitted|No
+Value | A message to indicate what the problem was. It will be logged. |Value | String|No
 
 **Example:**
 
