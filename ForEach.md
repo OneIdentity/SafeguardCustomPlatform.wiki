@@ -2,12 +2,12 @@ Executes a block of commands on each element in a collection of items
 
 **Parameters**
 
-Parameter Name | Description | Type|Expression/Variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|----|----
-CollectionName | The collection to iterate through | String|Not Permitted|Yes
-ElementName | The item of the collection that | String|Not Permitted|Yes
+CollectionName | The name of the variable that contains the collection to iterate through | String|String|Yes
+ElementName | The name of a variable that will be set to an item of the collection each time through the loop| String|String|Yes
 Body | The commands to be executed in the loop |Do Block|n/a| Yes
-MaxIterations|Limit the maximum number of iterations for the loop. Added in v7.2|Integer|Permitted| No
+MaxIterations|Limit the maximum number of iterations for the loop. Added in v7.2|Value|Integer| No
 
 **Example:**
 
