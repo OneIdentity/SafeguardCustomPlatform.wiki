@@ -2,9 +2,9 @@ Set the base address to use in HTTP requests
 
 **Parameters**
 
-Parameter Name | Description | Type|Expession/variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----| ---|--------
-Address | The base address to use in future HTTP requests | String | Permitted|Yes
+Address | The base address to use in future HTTP requests | Value| String|Yes
 
 **Example:**
 
