@@ -1,4 +1,4 @@
-Connect to a remote host.
+Connect to a remote host to establish an SSH, telnet or Tn3270 session.
 
 **Parameters**
 
@@ -12,17 +12,17 @@ Login | The login name to use for the connection |Value|String| Yes
 Password | The login password to use for the connection, if password authentication is required |Value| String|No
 UserKey | SSH Connections only. The user's SSH public key, if SSH key authentication is required instead of password authentication | Value|String|No
 RequestTerminal | SSH connections only. If true, request that a psuedo-terminal is allocated on the connection |Value| Boolean|No
-HostKey | SSH connections only. The SSH host key for the remote host | Value|String|No
+HostKey | SSH connections only. The SSH host key for the remote host. This will be compared that the server's host key if CheckHost=true| Value|String|No
 AutoAdjustCiphers | SSH connections only. Adjust or not the list of Ciphers when connecting to the SSH server (deprecated in 6.13)| Boolean|Boolean|No
 Timeout | Timeout for the connection. If not specified, then the default value for the connection type will be applied |Value|Integer|No
-EndOfDataSuffix | End of data character | Value|String|No
-EndOfLineSuffix | End of line character |Value| String|No
+EndOfDataSuffix | End of data character to use when Sending data| Value|String|No
+EndOfLineSuffix | End of line character character to use when sending data|Value| String|No
 WorkstationId | Tn3270 connections only. Specify the Workstation ID of the platform | Value|String| No
 UseSsl | Tn3270 connections only. If true, use SSL encryption | Value|Boolean|No
 SkipServerCertValidation | Tn3270 connections only. If true, do not validate the SSL certificate | Value|Boolean| No
-CheckHostKey | SSH connections only. If true, compare the host key with the one provided by the remote server |Value| Boolean|No
-SoftwareVersionVariableName | Variable that will be used to report the remote server’s software name and version, if the remote server provides this information | String|String| No
-TerminalType | SSH connections only. Terminal type to use for this connection. This parameter was added in Safeguard 2.11 | String|String|No
+CheckHostKey | SSH connections only. If true, compare the HostKey with the one provided by the remote server |Value| Boolean|No
+SoftwareVersionVariableName | The name of a variable that will be used to report the remote server’s software name and version, if the remote server provides this information | String|String| No
+TerminalType | SSH connections only. An optional terminal type to use for this connection. This parameter was added in Safeguard 2.11 | String|String|No
 
 **Example:**
 ```
