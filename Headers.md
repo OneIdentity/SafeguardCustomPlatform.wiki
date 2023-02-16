@@ -2,10 +2,10 @@ Add headers to an HTTP request object
 
 **Parameters**
 
-Parameter Name | Description | Type|Expression/Variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|---|---|
-RequestObjectName | The name of the HTTP request object | String|Not Permitted|Yes
-AddHeaders | The names and values of the headers to add to the request | object|n/a|Yes
+RequestObjectName | The name of the HTTP request object | String|String|Yes
+AddHeaders | The names and values of the headers to add to the request |Value| object|Yes
 
 **Example:**
 
