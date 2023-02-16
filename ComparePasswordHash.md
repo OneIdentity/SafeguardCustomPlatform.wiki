@@ -3,11 +3,11 @@ Note: the ResultVariable must be a valid variable name, and cannot itself be a v
 
 **Parameters**
 
-Parameter Name | Description | Type|Expression/Variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--------|----------------
-Password | The local password to hash and compare | String|Permitted|Yes
-SaltedHash | The hash obtained from the remote system with which to compare the password | String|Permitted|Yes
-ResultVariable | The name of a variable to create or update with a boolean result of the comparison | String|Not Permitted|No
+Password | The local password to hash and compare | Value|String|Yes
+SaltedHash | The hash obtained from the remote system with which to compare the password |Value| String|Yes
+ResultVariable | The name of a variable to create or update with a boolean result of the comparison | String|String|No
 
 
 **Example:**
