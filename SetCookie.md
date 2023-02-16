@@ -2,13 +2,13 @@ Add or update a cookie in cookie storage.
 
 **Parameters**
 
-Parameter Name | Description | Type|Expression/Variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
-Name | The name of the required cookie | String|Permitted|Yes
-Domain | The domain of the required cookie | String|Permitted| Yes
-Path | The path of the required cookie; defaults to / | String|Permitted| No
-Value | The value to assign the cookie | String|Permitted| Yes
-Secure | A boolean flag to indicate whether the cookie should be flagged secure; defaults to false | Boolean|Permitted| No
+Name | The name of the required cookie  |Value| String|Yes
+Domain | The domain of the required cookie  |Value| String| Yes
+Path | The path of the required cookie; defaults to /  |Value| String| No
+Value | The value to assign the cookie |Value | String| Yes
+Secure | A boolean flag to indicate whether the cookie should be flagged secure; defaults to false  |Value| Boolean| No
 
 
 **Example:**
