@@ -1,4 +1,8 @@
-The following table list the various scripting commands with a short description and an example usage.
+The following table list the various scripting commands with a short description and an example usage. 
+
+Click on a command name to show full details of the command and its parameters. 
+
+A command parameter can be of a fixed type (e.g. string, boolean) or of type 'Value'. A 'Value' can contain a variable, and the actual type will depend on the type of the variable. If the actual type does not match the expected resolved type defined for the parameter, then an error will occur. For more details about resolving variables see [Variable Reference](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Variables)        
 
 Command | Description
 --------- | -------------------
