@@ -2,12 +2,12 @@ Get the value of a cookie from cookie storage.
 
 **Parameters**
 
-Parameter Name | Description | Type|Expression/Variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|---|---|
-Name | The name of the required cookie | String|Permitted|Yes
-Domain | The domain of the required cookie | String|Permitted|Yes
-Path | The path of the required cookie; defaults to / | String|Permitted|No
-VariableName | The name of the variable to create or update with the cookie's value | String|Not Permitted|Yes
+Name | The name of the required cookie | Value|String|Yes
+Domain | The domain of the required cookie | Value|String|Yes
+Path | The path of the required cookie; defaults to / |Value| String|No
+VariableName | The name of the variable to create or update with the cookie's value | String|String|Yes
 
 
 **Example:**
