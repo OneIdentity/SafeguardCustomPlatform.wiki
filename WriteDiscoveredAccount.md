@@ -1,52 +1,50 @@
 A mechanism for the script to return account discovery information to the client.   
-This should be called for each account discovered on the remote host. A constraint filter must be configured to filter the required accounts that will be reported to the client (ie Safeguard). A constraint filter must be configured in the 'AccountDiscovery' operation parameter, but can be overridden in the FilterQuery property of the 'WriteDiscoveredAccount' command. 
-
-The results can be filtered by any or all of the following: user name, user id, group name, group id, relative id.
+This should be called for each account discovered on the remote host. A constraint filter must be configured to filter the required accounts that will be reported to the client (ie Safeguard). A constraint filter must be configured in the 'AccountDiscovery' operation parameter, but can be overridden in the FilterQuery property of the 'WriteDiscoveredAccount' command. The constraint filter can be used to match on any/all of the following: user name, user id, group name, group id, relative id.
 
 **Parameters**
 
-Parameter Name | Description | Type | Required
------------- | ------------- | ---- | -------
-Name | The name of the account | String | Yes
-UserId | The ID of the account | String | No
-GroupId | The group ID of the account | String | No
-Groups | The list of groups for this account, see below |Array | No
-FilterQuery | The filtering rules to filter the discovered accounts, see below | Object |No
+Parameter Name | Description | Type | Resolved Type |Required
+------------ | ------------- | ---- | -------|---|
+Name | The name of the discovered account | Value |String | Yes
+UserId | The ID of the discovered account | Value |String | No
+GroupId | The group ID of the discovered account |Value | String | No
+Groups | The list of groups for the discovered  account, see below |Value |Array | No
+FilterQuery |The filter to match the discovered accounts, see below | Object|Object |No
 
 
 **Group**
 Each group in the list of Groups is an object with the following properties
-Parameter Name | Description | Type |Required
------------- | ------------- | ---- | -------
-Name | The name of the group | String| No
-Id | The ID of the group |String|Yes
-Guid | The Guid of the group, if supported |String |No
+Parameter Name | Description | Type |Resolved Type|Required
+------------ | ------------- | ---- | -------|--|
+Name | The name of the group | String|String|  No
+Id | The ID of the group |String|String| Yes
+Guid | The Guid of the group, if supported |String |String| No
 
 
 **FilterQuery**
-A query is required to filter the results that will be reported to Safeguard. The query can alternatively be configured as an operation parameter called "DiscoveryQuery".  
+A query is required to filter the results that will be reported to Safeguard. The query can alternatively be configured as an operation parameter called "DiscoveryQuery". 
 
 
-Parameter Name | Description | Type|Required
------------- | ------------- | ---- | -------
-Rules | Array of rules, see below | Array|Yes
+Parameter Name | Description | Type|Resolved Type|Required
+------------ | ------------- | ---- | -------|--|
+Rules | Array of rules, see below | Array|Array|Yes
 
 
 **Rule**
-Parameter Name | Description | Type| Required
------------- | ------------- | ---- | ---------
-Name| A string to identify the rule |String| No
-Type| The filter type. This must be set to 'Constraints'|Enum|Yes
-Filters| The constraint filters to apply, see below|Object|No
+Parameter Name | Description | Type|Resolved Type| Required
+------------ | ------------- | ---- | ---------|--|
+Name| A string to identify the rule |String| String| No
+Type| The filter type. This must be set to 'Constraints'|String|String|Yes
+Filters| The constraint filters to apply, see below|Object|Object|No
 
 Constraint Filter
-Parameter Name | Description |Type| Required
------------- | ------------- | ---- | -------
-UserName | The Rule for UserName, '' for all | String|No
-UserId | The Rule for UserId, '' for all |String| No
-Group | The Rule for Group, '' for all | String|No
-GroupId | The Rule for GroupId, '' for all |String| No
-RelativeId | The Rule for RelativeId, '' for all | String|No
+Parameter Name | Description |Type| Resolved Type|Required
+------------ | ------------- | ---- | -------|--|
+UserName | The Rule for UserName, '' for all | String|String|No
+UserId | The Rule for UserId, '' for all |String|String| No
+Group | The Rule for Group, '' for all | String|String|No
+GroupId | The Rule for GroupId, '' for all |String|String| No
+RelativeId | The Rule for RelativeId, '' for all | String|String|No
 
 **Example 1: Filter on any userid > 100, overriding the 'AccountDiscovery' operation parameter passed in to the operation:**
 
