@@ -53,7 +53,7 @@ Safeguard invokes these operations with the needed data passed in as parameters.
 `DelegationPrefix` | `String` | The delegation prefix to use for privilege elevation, for example, `sudo`.
 `DependentPassword` | `Secret` | The new password to set for dependent systems in the UpdateDependentSystem operation.
 `DependentUsername` | `String` | The account name to target when updating dependent systems in the UpdateDependentSystem operation.
-`DiscoveryQuery` | `Object` | The filters for the `DiscoverAccounts` and `DiscoverAssets` operations that limit the data returned. 
+`DiscoveryQuery` | `Object` | The filter for the `DiscoverAccounts` operation to limit the data returned. For more details about the expected format of this object, see [WriteDiscoveredAccount](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/WriteDiscoveredAccount) 
 `DomainName` | `String` | The domain name of the account being manipulated.
 `EnablePassword` | `Secret` | The password for the 'enable' privileged user, used on Cisco platforms to elevate privilege. Note: the PrivilegedUser parameter must also be configured, with the default value 'enable'.
 `FuncAccountDn` | `String` | The distinguished name for the service account.
@@ -72,7 +72,7 @@ Safeguard invokes these operations with the needed data passed in as parameters.
 `Port` | `Integer` | The port to connect to on the remote host.
 `PrivilegedUser` | `String` | The name of the privileged 'account', which is used to elevate privileges, but cannot be used to login directly, e.g. 'enable' on cisco platforms, 'expert' on Checkpoint platforms.
 `RestartService` | `Boolean` | Whether to restart updated systems after changing the password as part of the UpdateDependentSystem operation.
-`ServiceDiscoveryQuery` | `Object` | The filters for the `DiscoverServices` operation that limit the data returned. 
+`ServiceDiscoveryQuery` | `Object` | The filters for the `DiscoverServices` operation that limit the data returned. For more details about the expected structure of this object, see [WriteDiscoveredService](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/WriteDiscoveredService)
 `SkipServerCertValidation` | `Boolean` | If true, do not validate SSL certificates when using SSL.
 `TacacsSecret` | `Secret` | The password to use when authenticating using Tacacs (Cisco ISE).
 `Timeout` | `Integer` | The timeout value used when establishing a connection to the remote host or sending/received data.
