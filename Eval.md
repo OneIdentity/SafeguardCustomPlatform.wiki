@@ -1,4 +1,4 @@
-Evaluate/Execute an in-line expression. The expression can be any valid C# inline expression see [Variable Reference](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Variables) for details
+A logic component that can be used to evaluate or execute an in-line expression. The expression can be any valid C# inline expression see [Variable Reference](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Variables) for details
 
 **Parameters**
 
@@ -21,7 +21,7 @@ Expression| The expression to evaluate. The _%{}%_ markers are not required sinc
 }
 ```
 
-**Example: create an object, and use eval to update the properties of the object**
+**Example: create a complex object, and use eval to update the properties of the object**
 ```
 {
     "SetItem": {
