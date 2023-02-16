@@ -2,23 +2,23 @@ Send an HTTP request
 
 **Parameters**
 
-Parameter Name | Description | Type|Expression/Variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
-RequestObjectName | The name of the variable that contains the HTTP request object | String|Not Permitted| Yes
-ResponseObjectName| An option variable name; the response to the request will be stored in this variable if present | String|Not Permitted| No
-Verb | The HTTP verb for the request (e.g. Get, Post, Put, Delete) | String|Not Permitted| Yes
-Url | The URL of the request| String|Permitted| Yes
-SubstitutionInUrl | Whether to perform variable substitution and inline-expression parsing on the Url property, defaults to false | Boolean|Not Permitted| No
-Content | The request body content as an object. Defaults to empty. See below for the structure of this property. | object|n/a| No
-IgnoreServerCertAuthentication | If true, skip validation of the remote server's HTTPS certificate. Strongly recommend only using this in testing. Defaults to false. | Boolean|Permitted| No
-AllowRedirect | If true, the client will automatically follow redirects sent in the response. Defaults to true. | Boolean|Not Permitted| No
-PersistCookies | If true, cookies will persist from this to future requests. If false, any cookies returned in the response to this request will immediately be forgotten. Defaults to true. | Boolean|Not Permitted| No
-IsSecret | Prevent logging of all request and response data. Defaults to false. | Boolean|Not Permitted| No
-UrlIsSecret | Prevent logging of the URL if it contains sensitive data. Added in V7.2 | Boolean|Not Permitted| No
-ProxyIp| The Ip address or hostname of a web proxy to use for this connection. Added in V7.2 | String|Permitted| No
-ProxyPort| The port number of the web proxy to connect to. Added in V7.2| String|Permitted|No
-ProxyUser| The user to authenticate to the web proxy. Added in V7.2| String| Permitted|No
-ProxyPassword| The password to authenticate the web proxy user. Added in V7.2| String| Permitted|No
+RequestObjectName | The name of the variable that contains the HTTP request object | String|String| Yes
+ResponseObjectName| An option variable name; the response to the request will be stored in this variable if present | String|String| No
+Verb | The HTTP verb for the request (e.g. Get, Post, Put, Delete) | String|String| Yes
+Url | The URL of the request|Value| String| Yes
+SubstitutionInUrl | Whether to perform variable substitution and inline-expression parsing on the Url property, defaults to false | Boolean|Boolean| No
+Content | The request body content as an object. Defaults to empty. See below for the structure of this property.|Value | object| No
+IgnoreServerCertAuthentication | If true, skip validation of the remote server's HTTPS certificate. Strongly recommend only using this in testing. Defaults to false.|Value | Boolean| No
+AllowRedirect | If true, the client will automatically follow redirects sent in the response. Defaults to true. | Boolean|Boolean| No
+PersistCookies | If true, cookies will persist from this to future requests. If false, any cookies returned in the response to this request will immediately be forgotten. Defaults to true. | Boolean|Boolean| No
+IsSecret | Prevent logging of all request and response data. Defaults to false. | Boolean|Boolean| No
+UrlIsSecret | Prevent logging of the URL if it contains sensitive data. Added in V7.2 | Boolean|Boolean| No
+ProxyIp| The Ip address or hostname of a web proxy to use for this connection. Added in V7.2 |Value| String| No
+ProxyPort| The port number of the web proxy to connect to. Added in V7.2|Value| String|No
+ProxyUser| The user to authenticate to the web proxy. Added in V7.2| String|Value|No
+ProxyPassword| The password to authenticate the web proxy user. Added in V7.2|Value| String|No
 
 **Content**
 
