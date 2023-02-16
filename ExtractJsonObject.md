@@ -2,11 +2,11 @@ Convert a JSON text string into a JSON object.  This object can be manipulated i
 
 **Parameters**
 
-Parameter Name | Description |Type|Expression/Variable| Required
+Parameter Name | Description |Type|Resolved Type| Required
 ------------ | ------------- | ----|--|----|
-JsonObjectName| The string containing the JSON | String|Not Permitted|Yes
-Name| The name of the variable that will be assigned the JSON object | String|Not Permitted| Yes
-ContainsSecret | If true, suppress logging what was converted and sets parameter Name as secret. Defaults to false. | Boolean|Not Permitted | No
+JsonObjectName| The string containing the JSON | String|String|Yes
+Name| The name of the variable that will be assigned the JSON object | String|String| Yes
+ContainsSecret | If true, suppress logging what was converted and sets parameter Name as secret. Defaults to false. | Boolean|Boolean | No
 
 **Example:**
 
