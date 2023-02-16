@@ -15,6 +15,11 @@
   with this document is the 
   [Generic Linux](https://github.com/OneIdentity/SafeguardCustomPlatform/blob/master/SampleScripts/SSH/GenericLinux.json) sample script.
 
+* **[Variable Reference](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Variables)**
+
+   An explanation of how variables are used and resolved in the platform script
+
+
 * **[Command Reference](Command-Reference)**
 
   This is a complete reference of the commands that are available in the custom platform
