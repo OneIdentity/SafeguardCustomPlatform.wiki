@@ -1,11 +1,11 @@
-Compare a password hash obtained from a remote system with a hash generated from a password locally.
-Note: the ResultVariable must be a valid variable name, and cannot itself be a variable : see [Variable Reference](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Variables)
+Compare a password hash obtained from a remote system with a hash generated from a password locally. The CryptSharp library is used to encrypt the local password.
+
 
 **Parameters**
 
 Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--------|----------------
-Password | The local password to hash and compare | Value|String|Yes
+Password | The plaintext password to hash and compare | Value|String|Yes
 SaltedHash | The hash obtained from the remote system with which to compare the password |Value| String|Yes
 ResultVariable | The name of a variable to create or update with a boolean result of the comparison | String|String|No
 
@@ -15,7 +15,7 @@ ResultVariable | The name of a variable to create or update with a boolean resul
 ```
 {
   "ComparePasswordHash": {
-    "Password": "%{ PasswordToHashAndCompare }%",
+    "Password": "%{ AccountPassword }%",
     "SaltedHash": "%{ RemoteHash }%",
     "ResultVariable": "PasswordMatches"
   }
@@ -25,7 +25,7 @@ ResultVariable | The name of a variable to create or update with a boolean resul
        "If": "PasswordMatches",
        "Then": {
           "Do":[
-              { "Comment" : { "Text" : "The password matched" }}
+              { "Log" : { "Text" : "The password matched" }}
           ]
        } 
     }
