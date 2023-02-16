@@ -2,9 +2,9 @@ A mechanism for the script to return arbitrary data to the client.
 
 **Parameters**
 
-Parameter Name | Description | Type|Expression/Variable|Required
------------- | ------------- | ----|--|--|
-Value| The data to be returned to the client |Any|Expression| Yes
+Parameter Name | Description | Type|Resolved Type|Required
+------------ | ------------- | ----|-------------|---|
+Value| The data to be returned to the client |Value|Any| Yes
 
 **Example:**
 
