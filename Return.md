@@ -8,9 +8,9 @@ If using a complex type, then you must access a variable using expression syntax
 
 **Parameters**
 
-Parameter Name | Description | Type|Expression/Variable|Required
+Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
-Value | The value to be returned | Expression|Permitted|Yes
+Value | The value to be returned | Value|Any|Yes
 
 **Example: return a simple type:**
 
