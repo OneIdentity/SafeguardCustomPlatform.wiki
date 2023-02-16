@@ -2,9 +2,9 @@ Disconnect from a remote host.
 
 **Parameters**
 
-Parameter Name | Description | Expression/Variable|Required
+Parameter Name | Description | Resolved Type|Required
 ------------ | ------------- | ----|---------
-ConnectionObjectName | The string that identifies which connection to disconnect | String|Not Permitted|Yes
+ConnectionObjectName | The string that identifies which connection to disconnect | String|String|Yes
 
 **Example:**
 
