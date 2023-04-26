@@ -14,11 +14,11 @@ IgnoreServerCertAuthentication | If true, skip validation of the remote server's
 AllowRedirect | If true, the client will automatically follow redirects sent in the response. Defaults to true. | Boolean|Boolean| No
 PersistCookies | If true, cookies will persist from this to future requests. If false, any cookies returned in the response to this request will immediately be forgotten. Defaults to true. | Boolean|Boolean| No
 IsSecret | Prevent logging of all request and response data. Defaults to false. | Boolean|Boolean| No
-UrlIsSecret | Prevent logging of the URL if it contains sensitive data. Added in V7.2 | Boolean|Boolean| No
-ProxyIp| The Ip address or hostname of a web proxy to use for this connection. Added in V7.2 |Value| String| No
-ProxyPort| The port number of the web proxy to connect to. Added in V7.2|Value| String|No
-ProxyUser| The user to authenticate to the web proxy. Added in V7.2| String|Value|No
-ProxyPassword| The password to authenticate the web proxy user. Added in V7.2|Value| String|No
+UrlIsSecret | Prevent logging of the URL if it contains sensitive data. **Added in V7.2** | Boolean|Boolean| No
+ProxyIp| The Ip address or hostname of a web proxy to use for this connection. **Added in V7.2** |Value| String| No
+ProxyPort| The port number of the web proxy to connect to. **Added in V7.2**|Value| String|No
+ProxyUser| The user to authenticate to the web proxy. **Added in V7.2**| String|Value|No
+ProxyPassword| The password to authenticate the web proxy user. **Added in V7.2**|Value| String|No
 
 **Content**
 
