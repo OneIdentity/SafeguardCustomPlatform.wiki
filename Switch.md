@@ -1,15 +1,23 @@
-This switch statement allows the contents of a variable to be tested for a match against a list of values. Each value is called a case and the variable being switched on is checked for each case. If defined, the DefaultCase is executed if no match is found.
+# Description
+The switch statement allows a different set of commands to be executed, depending on the value of a variable. If the value of the variable does not match any of the listed 'case' values, then a default set of commands is executed.
 
-**Parameters**
+# Parameters
 
 Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
-MatchValue | A string or variable whose contents is used in the cases evaluation for match  |Value| Any|Yes
-Cases | An array of CaseBlocks.  |Array| Array|Yes
-DefaultCase | The case block that contains the commands to be executed if there is no match  |Do Block| Do Block|No
+MatchValue | A variable or expression to compare with the list of cases  |Value| String|Yes
+Cases | An array of CaseBlocks, see below. The case blocks are evaluated in order and the first one that matches is executed. |Array| Array|Yes
+DefaultCase | The block of commands to be executed if no match was found |Do Block| Do Block|No
 
-_The case blocks are evaluated in order and the first one whose CaseValue matches the MatchValue is executed as the match. A CaseBlock contains a CaseValue and an associated DoBlock that contains the commands to be executed. The CaseValue must evaluate to a string or a regular expression._
+# Types
+## CaseBlock
 
+Parameter Name | Description | Type|Resolved Type|Required
+------------ | ------------- | ----|--|--|
+CaseValue| The value to compare against the MatchValue. This should resolve to a string or a regular expression. |Value| String|Yes
+Do| The list of commands to be executed if this CaseValue matches MatchValue.  |Do Block| Do Block|Yes
+
+# Examples
 **Example:**
 
 ```
@@ -38,6 +46,14 @@ _The case blocks are evaluated in order and the first one whose CaseValue matche
         "Do": [
           {
             "Throw": { "Value": "password is too long" }
+          }
+        ]
+      },
+      {
+        "CaseValue": "error: .*",
+        "Do": [
+          {
+            "Throw": { "Value": "an error occurred: %ReturnStatus%" }
           }
         ]
       }
