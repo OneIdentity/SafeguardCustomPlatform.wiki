@@ -1,10 +1,17 @@
+# Description
+
 Set the base address to use in HTTP requests
 
-**Parameters**
+# Parameters
 
 Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----| ---|--------
 Address | The base address to use in future HTTP requests | Value| String|Yes
+
+# Compatibility
+
+This command was introduced in Safeguard 2.8
+# Examples
 
 **Example:**
 
@@ -31,6 +38,3 @@ Address | The base address to use in future HTTP requests | Value| String|Yes
     }
 }
 ```
-**Compatibility**
-
-This command was introduced in Safeguard 2.8
