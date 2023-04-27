@@ -7,10 +7,10 @@ This should be called for each authorized key discovered for the account on the 
 
 Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ---- | -------|----
-SshKey| The public key string | Array| String|Yes
-KeyType| The public key type|Array|  String|Yes
-Comment| The public key comment | Array| String|No
-Options| The public key options | Array| String|No
+SshKey| The discovered public key string | Value| String|Yes
+KeyType| The discovered public key type|Value|  String|Yes
+Comment| The discovered public key comment | Value| String|No
+Options| The discovered public key options | Value| String|No
 
 # Examples
 
