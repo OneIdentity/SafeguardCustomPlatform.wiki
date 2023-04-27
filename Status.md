@@ -1,39 +1,25 @@
+# Description
 Publish a progress status message via the framework.
 
-**Parameters**
+# Parameters
 
 Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
 Type | The high level status type (See list below) | string| Enum (StatusType)|Yes
 Percent |  approximate indication of progress as a percentage | Integer|Integer| Yes
-Message | The message to publish |object| Message object|n/a| Yes
+Message | The message object to publish, see below |object| Message|n/a| Yes
 
-
-**Message Object**
+# Types
+## Message 
 
 Parameter Name | Description | Type|Resolved Type|Required
 ------------  | ------------- | ----|--|--|
-Name |The symbolic name that represents a status message int the status string resource (See table below) | String|Enum (MessageId)|Yes
-Parameters | Parameters used to format the message identified by Name. see the message list for expected parameters| Array|Array|No
+Name |The symbolic name that represents a status message in the status string resource (See table below) | String|Enum (MessageId)|Yes
+Parameters | The list of expected parameters to format the message identified by Name. See the message list for expected parameters| Array|Array|No
 
 
 
-**Example:**
-
-```
-{
-  "Status": {
-    "Type": "Checking",
-    "Percent": 10,
-    "Message": {
-      "Name": "AssetTestingConnectionWithAddress",
-      "Parameters": [ "Asset Name", "Asset Address" ]
-    }
-  }
-}
-```
-
-**Status Types**
+## StatusType
 * Success
 * Failure
 * Connecting
@@ -51,9 +37,9 @@ Parameters | Parameters used to format the message identified by Name. see the m
 * Discovering
 
 
-**Defined Messages**
+## Message Id and Expected Parameters
 
-Name | Value | Comment
+Name | Value | Parameter Description
 -------- | ---------- | ------------- 
 AccessRestricted | Password cannot be changed because access to account {0} is currently restricted. | {0} = Name of account
 AccountHasLoginApprovalsEnabled | Unable to continue with task as Login Approvals is enabled for account {0}. | {0} = Asset name
@@ -375,3 +361,22 @@ VmwareApiVersionNotSupported | vSphere management API version {0} not supported.
 VmwareServerTypeNotRecognised | Unable to determine vSphere server type of asset {0}. | {0} = Asset name
 WinLoginFail|Integrated security is not available because a connection could not be established to Windows host {0} as account {1}. |{0} = Address, {1} = Name of account
 WrongGroupMembership| The managed account must be a member of the admin or readonly admin groups.|
+
+
+
+# Examples
+
+**Example:**
+
+```
+{
+  "Status": {
+    "Type": "Checking",
+    "Percent": 10,
+    "Message": {
+      "Name": "AssetTestingConnectionWithAddress",
+      "Parameters": [ "Asset Name", "Asset Address" ]
+    }
+  }
+}
+```
