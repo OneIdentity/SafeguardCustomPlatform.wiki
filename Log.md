@@ -1,14 +1,17 @@
+# Descrition
+
 Write a message to the operation debug log.
 
-**Parameters**
+# Parameters
 
 Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|---|
 Text | The content to be logged|Value | String|No
 
-**Example:**
+# Examples:
 
 ```
 { "SetItem": {"Name": "boolTest","Value": true }},
-{ "Log": { "Text": "The value of boolTest is: %boolTest%" }}
+{ "SetItem": {"Name": "stringTest","Value": "this is a string value"}},
+{ "Log": { "Text": "The value of boolTest is: %{ boolTest }% and stringTest is %stringTest%" }}
 ```
