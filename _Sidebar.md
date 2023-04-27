@@ -3,4 +3,5 @@
   * [Writing a Custom Platform Script](Writing-A-Custom-Platform-Script)
   * [Variable Reference](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Variables)
   * [Command Reference](Command-Reference)
+  * [Predefined Status Message List](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Predefined-Status-Message-List)
 * [Sample Scripts](https://github.com/OneIdentity/SafeguardCustomPlatform/blob/master/SampleScripts)
