@@ -1,6 +1,8 @@
+# Description
+
 Remove a cookie from the cookie storage to eliminate it from future HTTP requests.
 
-**Parameters**
+# Parameters
 
 Parameter Name | Description | Type |Resolved Type|Required
 ------------ | ------------- | ---- | -------|-------------
@@ -8,6 +10,10 @@ Name | The name of the cookie to remove | Value |String |Yes
 Domain | The domain of the cookie to remove | Value|String |Yes
 Path | The path of the cookie to remove; defaults to / |Value|String| No
 
+# Compatibility
+
+This command was introduced in Safeguard 2.8
+# Examples
 
 **Example:**
 
@@ -32,6 +38,3 @@ Path | The path of the cookie to remove; defaults to / |Value|String| No
     }
 }
 ```
-**Compatibility**
-
-This command was introduced in Safeguard 2.8
