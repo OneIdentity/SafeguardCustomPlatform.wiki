@@ -1,11 +1,13 @@
-A mechanism for the script to return arbitrary data to the client.
+# Description
+A mechanism for the script to return arbitrary data, of any type, to the client.
 
-**Parameters**
+# Parameters
 
 Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|-------------|---|
 Value| The data to be returned to the client |Value|Any| Yes
 
+# Examples
 **Example:**
 
 ```
@@ -17,7 +19,7 @@ Value| The data to be returned to the client |Value|Any| Yes
   {
     "SetItem": {
       "Name": "ExampleArray",
-      "Value": [ "And", "this", "to" ]
+      "Value": [ "And", "this", "too" ]
     }
   },
   {
