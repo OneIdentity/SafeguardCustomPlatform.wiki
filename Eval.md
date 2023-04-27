@@ -1,10 +1,13 @@
+# Description
 A logic component that can be used to evaluate or execute an in-line expression. The expression can be any valid C# inline expression see [Variable Reference](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Variables) for details
 
-**Parameters**
+# Parameters
 
 Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
 Expression| The expression to evaluate. The _%{}%_ markers are not required since this can only accept an expression. |Value|n/a|Yes
+
+# Examples
 
 **Example: add an object to a list of discovered groups**
 ```
