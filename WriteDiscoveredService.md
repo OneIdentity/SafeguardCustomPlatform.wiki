@@ -46,6 +46,10 @@ Account| The string to match the discovered Account; null or empty string will m
 ServiceName| The string to match the discovered ServiceName; null or empty string will match all |String|String| No
 ServiceType| An array of service types to matchl valid values are Valid values are:_WinService, WinTask, WinIisPool, WinDCom, WinComPlus_, [] for all | Array|Array|No
 
+# Compatibility
+
+This command was introduced in Safeguard V2.11
+
 # Examples
 **Example 1: Filter on any account name beginning with 'admin', overriding the 'ServiceDiscovery' operation parameter passed in to the operation:**
 
