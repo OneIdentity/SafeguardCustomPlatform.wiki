@@ -1,7 +1,8 @@
+# Description
 A mechanism for the script to return account discovery information to the client.   
 This should be called for each account discovered on the remote host. A constraint filter must be configured to filter the required accounts that will be reported to the client (ie Safeguard). A constraint filter must be configured in the 'AccountDiscovery' operation parameter, but can be overridden in the FilterQuery property of the 'WriteDiscoveredAccount' command. The constraint filter can be used to match on any/all of the following: user name, user id, group name, group id, relative id.
 
-**Parameters**    
+# Parameters    
 
 Parameter Name | Description | Type | Resolved Type |Required
 ------------ | ------------- | ---- | -------|---|
@@ -12,8 +13,9 @@ Groups | The list of groups of which the discovered  account is a member. Each e
 Roles | The list of roles of which the discovered account is a member. Each element of the array resolves to a Role object, see below. **Added in v7.3** | Value | Array | No
 Permissions | The list of permissions available to the discovered account. Each element of the array resolves to a string value. **Added in v7.3** | Value | Array | No
 FilterQuery |The filter to match the discovered accounts, see below | Object|Object |Yes
-        
-**Group**    
+
+# Types        
+## Group  
     
 Each group in the list of Groups is an object with the following properties
 Parameter Name | Description | Type |Resolved Type|Required
@@ -22,7 +24,7 @@ Name | The name of the group | String|String|  Yes
 Id | The ID of the group |String|String| No
 Guid | The Guid of the group, if supported |String |String| No
     
-**Role**    
+## Role    
     
 Each role in the list of Roles is an object with the following properties.
 Parameter Name | Description | Type |Resolved Type|Required
@@ -30,15 +32,15 @@ Parameter Name | Description | Type |Resolved Type|Required
 Name | The name of the role| String|String|  Yes
 RoleId | The ID of the role|String|String| No
        
-**FilterQuery**        
+## FilterQuery        
     
 A query is required to filter the results that will be reported to Safeguard. The query can alternatively be configured as an operation parameter called "DiscoveryQuery".     
     
 Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ---- | -------|--|
-Rules | An optional array of rules tp apply, see below. If no rules are configured, all accounts will match the filter.| Array|Array|No
+Rules | An optional array of rules to apply, see below. If no rules are configured, all accounts will match the filter.| Array|Array|No
     
-**Rule**    
+## Rule    
 Each rule provides a filter to apply to the discovered list of accounts.    
           
 Parameter Name | Description | Type|Resolved Type| Required
@@ -47,7 +49,7 @@ Name| A string to identify the rule |String| String| Yes
 Type| The filter type. This must be set to 'Constraints'|String|String|Yes
 Filters| The constraint filters to apply, see below. If no constraints are configured,  all accounts will match the filter.|Object|Object|Yes
     
-**Constraint Filter**    
+## Constraint Filter   
 A set of properties that can be used to filter a discovered account.
     
 Parameter Name | Description |Type| Resolved Type|Required
@@ -60,6 +62,7 @@ RelativeId | The string to match the discovered RelativeId; null or empty string
 Role | The string to match the discovered Role; null or empty string will match all | String|String|No
 Permission|The string to match the discovered permission; null or empty string will match all | String|String|No
 
+# Examples
 **Example 1: Filter on any userid > 100, overriding the 'AccountDiscovery' operation parameter passed in to the operation:**
 
 ```
