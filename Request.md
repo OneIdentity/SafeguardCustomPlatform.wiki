@@ -6,7 +6,8 @@ Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
 RequestObjectName | The name of the variable that contains the HTTP request object | String|String| Yes
 ResponseObjectName| An option variable name; the response to the request will be stored in this variable if present | String|String| No
-Verb | The HTTP verb for the request (e.g. Get, Post, Put, Delete) | String|String| Yes
+Verb **(< V7.3)**| The HTTP verb for the request (e.g. Get, Post, Put, Delete) | String|String| Yes
+Verb **(>= V7.3)**| The HTTP verb for the request (e.g. Get, Post, Put, Delete) | Value|String| Yes
 Url | The URL of the request|Value| String| Yes
 SubstitutionInUrl | Whether to perform variable substitution and inline-expression parsing on the Url property, defaults to false | Boolean|Boolean| No
 Content | The request body content as an object. Defaults to empty. See below for the structure of this property.|Value | object| No
