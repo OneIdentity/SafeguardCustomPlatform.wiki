@@ -10,7 +10,7 @@ Parameter Name | Description | Type |Resolved Type|Required
 ServiceName | The name of the service | Value|String | Yes
 DisplayName| The display name of the service (if different from the name)| Value|String | No
 Account| The account that the service runs as | Value|String | No
-ServiceType| The type of service. Valid values are:_WinService, WinTask, WinIisPool, WinDCom, WinComPlus_ |Value|String|Yes
+ServiceType|<ul align="left"> The type of service. Valid values are: <li> WinService</li> <li>WinTask</li> <li>WinIisPool</li> <li>WinDCom</li> <li>WinComPlus</li></ul> |Value|String|Yes
 Enabled | Whether the service is enabled|Value|Boolean|No
 LocalAccount|Set to true if the account is local; set to false if the account is a directory account. **Added in V7.2**|Value|Boolean|No
 FilterQuery | The filtering rules to filter the discovered services, see below | Object |Object|Yes
