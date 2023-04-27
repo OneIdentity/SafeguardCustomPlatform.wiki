@@ -28,12 +28,12 @@ Value| The data to be returned to the client |Value|Any| Yes
     }
   }
 ```
-The data supplied by WriteResponseObject can be retrieved by getting against the Response end point with the operation ID. For example:
+The data supplied by WriteResponseObject can be retrieved with a Get request to the Operations.<operationid>/Response endpoint. For example, Get request:
 ```
 https://Address:Port/api/v1/Operations/c06bfeaa-0b79-4008-b002-7ce8b6aea26e/Response
 ```
 
-Returns:
+Returns data set by the above example:
 
 ```
 {
