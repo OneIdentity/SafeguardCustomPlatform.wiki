@@ -12,6 +12,10 @@ KeyType| The discovered public key type|Value|  String|Yes
 Comment| The discovered public key comment | Value| String|No
 Options| The discovered public key options | Value| String|No
 
+# Compatibility
+
+This command was introduced in Safeguard v6.6
+
 # Examples
 
 **Example 1:**
