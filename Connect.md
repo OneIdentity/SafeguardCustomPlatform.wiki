@@ -1,6 +1,8 @@
-Connect to a remote host to establish an SSH, telnet or Tn3270 session.
+# Description
 
-**Parameters**
+Connect to a remote host to establish an interactive SSH, telnet or Tn3270 session.
+
+# Parameters
 
 Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|----|--------
@@ -23,6 +25,7 @@ SkipServerCertValidation | Tn3270 connections only. If true, do not validate the
 CheckHostKey | SSH connections only. If true, compare the HostKey with the one provided by the remote server |Value| Boolean|No
 SoftwareVersionVariableName | The name of a variable that will be used to report the remote server’s software name and version, if the remote server provides this information | String|String| No
 TerminalType | SSH connections only. An optional terminal type to use for this connection. This parameter was added in Safeguard 2.11 | String|String|No
+# Examples
 
 **Example:**
 ```
