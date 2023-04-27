@@ -1,6 +1,7 @@
+# Description
 Define the authentication method to use with an HTTP request
 
-**Parameters**
+# Parameters
 
 Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|---|---|
@@ -9,16 +10,17 @@ Type| The type of authentication. Valid values are:  _Basic_ and _Digest_ |Strin
 Credentials| The values to provide for the selected authentication  |Value|object| Yes
 
 
-**Credentials**
+# Types
+## Credentials
 
-For Basic authentication:
+**For Basic authentication:**
 
 Property Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
 Login| The name of the account |Value| String|Yes
 Password| Password of the account |Value| String| Yes
 
-For Digest authentication:
+**For Digest authentication:**
 
 Property Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--
@@ -28,10 +30,13 @@ Uri| Uri associated with authentication|Value | String| Yes
 Domain| Domain associated with authentication|Value | String| No
 
 
-**Examples:**
+# Compatibility
 
+This command was introduced in Safeguard 2.8
 
-Set up Basic authentication for a request
+# Examples:
+
+**Example: Set up Basic authentication for a request**
 
 ```
 {
@@ -64,7 +69,7 @@ Set up Basic authentication for a request
 ```
 
 
-Set up Digest authentication for a request
+**Example: Set up Digest authentication for a request**
 
 ```
 {
@@ -97,8 +102,4 @@ Set up Digest authentication for a request
 }
 ```
 
-NOTE: It is strongly advised that you only use https:// URI scheme.
-
-**Compatibility**
-
-This command was introduced in Safeguard 2.8
+**NOTE: It is strongly advised that you only use https:// URI scheme.**
