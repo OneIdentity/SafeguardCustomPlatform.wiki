@@ -5,7 +5,7 @@ Publish a progress status message via the framework.
 
 Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
-Type | The high level status type. This can be any of the following values:  **_Success, Failure, Connecting, Checking, Changing, PasswordMismatch, HostKeyMismatch,  ServiceChangePasswordSuccess, ServiceChangePasswordFailure, ServiceRestartSuccess, ServiceRestartFailure, TaskChangePasswordSuccess, TaskChangePasswordFailure, AuthorizedKeyMismatch, Discovering_** | string| Enum (StatusType)|Yes
+Type | <ul align="left">The high level status type. This can be any of the following values:  <li>Success</li> <li>Failure</li> <li>Connecting</li> <li>Checking</li> <li>Changing</li> <li>PasswordMismatch, <li>HostKeyMismatch,  <li>ServiceChangePasswordSuccess, <li>ServiceChangePasswordFailure, <li>ServiceRestartSuccess</li> <li>ServiceRestartFailure</li> <li>TaskChangePasswordSuccess</li> <li>TaskChangePasswordFailure</li> <li>AuthorizedKeyMismatch</li> <li>Discovering</li> | string| Enum (StatusType)|Yes
 Percent |  approximate indication of progress as a percentage | Integer|Integer| Yes
 Message | The message object to publish, see below |object| Message|n/a| Yes
 
