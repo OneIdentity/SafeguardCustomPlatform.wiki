@@ -11,7 +11,7 @@ Append | Indicates that the data received should be added to the data already in
 ExpectTimeout | The time to wait, in milliseconds, for the ExpectRegex condition to match |Value| String| No
 ExpectRegex | A regular expression string used to determine if we are done receiving. The receive continues until the pattern is matched in the received data or the ExpectTimeout time is reached.|Value | String| No
 ContainsSecret | Set to true to suppress logging in the platform task comms log if the buffer contains sensitive data. Default=false. | Boolean|Boolean| No
-ExpectOptions | An optional array of options to apply to the regex. Valid values are _Singleline, Multiline, IgnoreCase, IgnorePatternWhiteSpace, RightToLeft_. **Added in Safeguard v6.13**|Array| Array| No
+ExpectOptions | <ul align="left"> An optional array of options to apply to the regex. Valid values are <li>Singleline</li> <li>Multiline</li> <li>IgnoreCase</li> <li>IgnorePatternWhiteSpace</li> <li>RightToLeft</li> </ul>. **Added in Safeguard v6.13**|Array| Array| No
 TimeoutResultVariableName | The name of a variable to store the result if a timeout occurs without a match. **Added in Safeguard v6.13**| String|String|No
 
 # Examples
