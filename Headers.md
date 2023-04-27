@@ -1,13 +1,18 @@
+# Description
 Add headers to an HTTP request object
 
-**Parameters**
+# Parameters
 
 Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|---|---|
 RequestObjectName | The name of the HTTP request object | String|String|Yes
 AddHeaders | The names and values of the headers to add to the request |Value| object|Yes
 
-**Example:**
+# Compatibility
+
+This command was introduced in Safeguard 2.8
+
+# Examples:
 
 ```
 {
@@ -21,6 +26,3 @@ AddHeaders | The names and values of the headers to add to the request |Value| o
 }
 ```
 
-**Compatibility**
-
-This command was introduced in Safeguard 2.8
