@@ -1,6 +1,7 @@
+# Description
 Executes a block of commands on each element in a collection of items
 
-**Parameters**
+# Parameters
 
 Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|----|----
@@ -9,8 +10,7 @@ ElementName | The name of a variable that will be set to an item of the collecti
 Body | The commands to be executed in the loop |Do Block|n/a| Yes
 MaxIterations|Limit the maximum number of iterations for the loop. Added in v7.2|Value|Integer| No
 
-**Example:**
-
+# Examples
 ```
 {
   "SetItem": {
