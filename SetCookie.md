@@ -1,6 +1,7 @@
+# Description
 Add or update a cookie in cookie storage.
 
-**Parameters**
+# Parameters
 
 Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
@@ -8,10 +9,13 @@ Name | The name of the required cookie  |Value| String|Yes
 Domain | The domain of the required cookie  |Value| String| Yes
 Path | The path of the required cookie; defaults to /  |Value| String| No
 Value | The value to assign the cookie |Value | String| Yes
-Secure | A boolean flag to indicate whether the cookie should be flagged secure; defaults to false  |Value| Boolean| No
+Secure | A boolean flag to indicate whether the cookie should be flagged secure. **A cookie that is flagged secure will only be transmitted to the remote HTTP server over a secure link, using HTTPS.** default= false  |Value| Boolean| No
 
+# Compatibility
 
-**Example:**
+This command was introduced in Safeguard 2.8
+
+# Examples
 
 ```
 {
@@ -25,10 +29,4 @@ Secure | A boolean flag to indicate whether the cookie should be flagged secure;
 }
 ```
 
-**Secure Flag**
 
-A cookie that is flagged secure will only be transmitted to the remote HTTP server over a secure link, using HTTPS.
-
-**Compatibility**
-
-This command was introduced in Safeguard 2.8
