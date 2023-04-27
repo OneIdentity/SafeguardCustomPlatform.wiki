@@ -1,5 +1,6 @@
 * [Wiki Home](Home)
   * [The Structure of a Custom Platform Script](The-Structure-of-a-Custom-Platform-Script)
   * [Writing a Custom Platform Script](Writing-A-Custom-Platform-Script)
+  * [Variable Reference](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Variables)
   * [Command Reference](Command-Reference)
 * [Sample Scripts](https://github.com/OneIdentity/SafeguardCustomPlatform/blob/master/SampleScripts)
