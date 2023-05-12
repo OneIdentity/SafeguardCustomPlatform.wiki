@@ -66,11 +66,11 @@ Permission|The string to match the discovered permission; null or empty string w
 **Example 1: Filter on any userid > 100, overriding the 'AccountDiscovery' operation parameter passed in to the operation:**
 
 ```
-{
+      {
         "WriteDiscoveredAccount": {
           "Name": "Tom",
           "UserId": "1234",
-          "Groups": "[ { 'Name': 'groupName1' }, { 'Id': '654' }, { 'Id': '987', 'Name': 'groupName3' }, ]",
+          "GroupId": "2345",
           "FilterQuery": {
             "Rules": [
               {
@@ -128,12 +128,12 @@ Permission|The string to match the discovered permission; null or empty string w
   {
     "SetItem": {
       "Name": "GroupList",
-      "Value": "%{new List<DiscoverGroup>();}%"
+      "Value": "%{new List<DiscoveredGroup>();}%"
     }
   },
   {
     "Eval": {
-      "Expression": "%{GroupList.Add(new DiscoverGroup{Name=GroupName, Id=GroupId})}%"
+      "Expression": "%{GroupList.Add(new DiscoveredGroup(GroupName, GroupId))}%"
     }
   },
   {
