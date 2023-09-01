@@ -31,6 +31,13 @@
   Rather than starting from scratch, it is recommended that you download and modify an
   existing sample when creating your first custom platform scripts.
 
+  Some useful sample SSH scripts are provided for :     
+[Interactive SSH session using Password or ssh key authentication](https://github.com/OneIdentity/SafeguardCustomPlatform/blob/master/SampleScripts/SSH/GenericLinux.json)    
+[Interactive SSH session with AD authentication](https://github.com/OneIdentity/SafeguardCustomPlatform/blob/master/SampleScripts/SSH/GenericLinuxWithAD.json)    
+[Non-interactive SSH session](https://github.com/OneIdentity/SafeguardCustomPlatform/blob/master/SampleScripts/SSH/LinuxSshBatchModeExample.json)    
+[SSH key management](https://github.com/OneIdentity/SafeguardCustomPlatform/blob/master/SampleScripts/SSH/GenericLinuxWithSSHKeySupport.json)    
+[using restricted SSH authorized key authentication](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Support-for-Restricted-Authorized-SSH-Key-Authentication)    
+
 * **[TN3270/TN5250 for SPP and SPS](https://github.com/OneIdentity/SafeguardCustomPlatform/tree/master/PatternFiles)**
 
   Safeguard for Privileged Passwords (SPP) supports session access requests to 
