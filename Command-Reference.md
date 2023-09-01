@@ -16,7 +16,7 @@ Command | Description
 [DiscoverSshHostKey](DiscoverSshHostKey) | Retrieve the SSH host key of a remote host (SSH only).
 [CryptMd5](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/CryptMd5) | MD5 encrypt a string
 [Eval](Eval) |A logic component that will evaluate/execute an in-line expression.
-[ExecuteCommand](ExecuteCommand) | Execute a command on the remote host
+[Execute Command](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Execute-Command)| Execute a command on the remote host
 [ExtractFormData](ExtractFormData) | Extract form inputs from a HTML page
 [ExtractJsonObject](ExtractJsonObject) | Convert a JSON text string into a JSON object
 [For](For) | A logic component that will execute a block of commands in a loop.
