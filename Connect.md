@@ -1,6 +1,6 @@
 # Description
 
-Connect to a remote host to establish an interactive SSH, telnet or Tn3270 session.
+Connect to a remote host to establish an SSH, telnet or Tn3270 session.
 
 # Parameters
 
