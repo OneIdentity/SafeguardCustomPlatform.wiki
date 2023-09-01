@@ -13,7 +13,7 @@ Port | Port number. If not specified, the default port for the connection type w
 Login | The login name to use for the connection |Value|String| Yes
 Password | The login password to use for the connection, if password authentication is required |Value| String|No
 UserKey | SSH Connections only. The user's SSH public key, if SSH key authentication is required instead of password authentication | Value|String|No
-RequestTerminal | SSH connections only. If true, request that a psuedo-terminal is allocated on the connection, in which case an interactive shell session is opened on the remote host. Send and Receive can be used on this connection. If false, only the ExecuteCommand can be used to run a remote command on the connection. |Value| Boolean|No
+RequestTerminal | SSH connections only. If true, request that a psuedo-terminal is allocated on the connection, in which case an interactive shell session is opened on the remote host. Send and Receive can be used on this connection. If false, a pseudo=terminal is not opened, and only the ExecuteCommand can be used to run a remote command on the connection. |Value| Boolean|No
 HostKey | SSH connections only. The SSH host key for the remote host. This will be compared that the server's host key if CheckHost=true| Value|String|No
 AutoAdjustCiphers | SSH connections only. Adjust or not the list of Ciphers when connecting to the SSH server (deprecated in 6.13)| Boolean|Boolean|No
 Timeout | Timeout for the connection. If not specified, then the default value for the connection type will be applied |Value|Integer|No
