@@ -1,0 +1,2 @@
+[ExecuteCommand (V7.3 and earlier)](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/ExecuteCommand-(V7.3-and-earlier))    
+[ExecuteCommand (V7.4 and later)](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/ExecuteCommand-(V7.4-and-later))
