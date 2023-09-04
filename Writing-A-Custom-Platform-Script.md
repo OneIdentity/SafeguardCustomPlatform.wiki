@@ -7,18 +7,18 @@ There are a selection of sample scripts, e.g. [Generic Linux](https://github.com
 Scripts will be written with the intent to work with Safeguard. To accomplish this, we need to understand a little about how Safeguard and the custom platform engine interact. Safeguard communicates with custom platform engine via a predefined set of operations and parameters. 
 A script does not need to support all of the operations. Typically, a script that communicates using SSH would support at least `CheckSystem`, `CheckPassword`, `ChangePassword` and `DiscoverSshHostKey`. The operations that a script can support include:
 
-* `CheckSystem` – Verify that the service account has privileged access to the remote host.
-* `CheckPassword` – Verify that the given account user and password are valid on the remote host.
+* `CheckSystem` – Verify that the service account has privileged access to the remote host. At a minimum, this should verify that the service account can connect to the asset. Typically, it will check that the service account has access to the account password information on the asset.
+* `CheckPassword` – Verify that the given account user and password are valid on the remote host. On platforms where the password hash is available to a provileged account (e.g. from the /etc/shadow file on Unix), then the password can be verified by comparing the encrypted password hash. Otherwise, the password can be verified by authenticating as the account.
 * `ChangePassword` – Change the password for the given user on the remote host.
-* `DiscoverSshHostKey` – Get the SSH host key of the remote host.
-* `DiscoverAccounts` – Get a list of accounts with associated information for a given asset.
-* `DiscoverServices` - Get a list of systems (e.g. Windows Services, Scheduled Tasks, IIS application pools, COM+ applications) running as user accounts on a given Windows asset.
-* `DisableAccount` – Disable the specified account on an asset.
+* `DiscoverSshHostKey` – Get the SSH host key of the remote host. This requires an SSH connection to the remote host, but does not require user authentication.
+* `DiscoverAccounts` – Get a list of local accounts with associated group information for a given asset.
+* `DiscoverServices` - Get a list of predefined Windows systems (ie. Windows Services, Scheduled Tasks, IIS application pools, COM+ applications) running as user accounts on a given Windows asset.
+* `DisableAccount` – Disable the specified account on an asset
 * `EnableAccount` – Enable the specified account on an asset.
 * `ChangeSshKey` – Configure or replace an authorized key for a given account on an asset.
-* `CheckSshKey` – Check if a given SSH key is configured in a user account's authorized key file on an asset.
+* `CheckSshKey` – Check if a given SSH key is configured in a user account's authorized key file on an asset. Note that this operation typically verifies the configuration, but does not attempt to authenticate the key.
 * `DiscoverAuthorizedKeys` – Report all the authorized keys configured for a specified account on an asset.    
-* `UpdateDependentSystem` - Update the password for all systems running on a windows asset as a given user account.
+* `UpdateDependentSystem` - Update the password for all systems running on a asset as a given user account. For Winodws only, this operation can update all the predefined Windows systems (ie Windows services, Scheduled Tasks, IIS application pools, COM+ applications). For a platforms that supports Custom Dependencies, then a custom command can be used to perform any custom updates required.
 * `RemoveAuthorizedKey` - Remove an authorized key for a specified account on an asset.    
 
 Within the script, each operation defines what information it expects by defining an array of parameters. The parameter definition includes:
