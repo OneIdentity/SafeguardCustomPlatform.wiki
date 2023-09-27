@@ -8,8 +8,8 @@ Parameter Name | Description | Type|Resolved Type|Required
 ------------ | ------------- | ----|--|--|
 RequestObjectName | The name of the variable that contains the HTTP request object | String|String| Yes
 ResponseObjectName| An option variable name; the response to the request will be stored in this variable if present | String|String| No
-Verb **(< Safeguard V7.3)**| The HTTP verb for the request (e.g. Get, Post, Put, Delete) | String|String| Yes
-Verb **(>= Safeguard V7.3)**| The HTTP verb for the request (e.g. Get, Post, Put, Delete) | Value|String| Yes
+Verb **(< Safeguard V7.3)**| The HTTP verb for the request. The supported verbs are: Get, Put, Delete, Post | String|String| Yes
+Verb **(>= Safeguard V7.3)**| The HTTP verb for the request. The supported verbs are: Get, Put, Delete, Post, Patch, Head, Options, Trace | Value|String| Yes
 Url | The URL of the request|Value| String| Yes
 SubstitutionInUrl | Whether to perform variable substitution and inline-expression parsing on the Url property, defaults to false | Boolean|Boolean| No
 Content | The request body content as an object.  See below for the structure of this property. Default=empty.|Value | object| No
