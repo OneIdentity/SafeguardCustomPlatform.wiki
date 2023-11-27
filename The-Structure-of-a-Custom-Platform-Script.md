@@ -42,6 +42,8 @@ Safeguard currently supports a number of operation types. Each type is optional 
 | DiscoverAuthorizedKeys | User to discover all the authorized keys configured for a user account |
 | EnableAccount | Used to enable a user account |
 | DisableAccount | Used to disable a user account |
+| ElevateAccount | Used to elevate a user account |
+| DemoteAccount | Used to demote a user account |
 | CheckSshKey| Used to check whether an authorized key is configured for a user account |
 | DiscoverAccounts | Used to discover all user accounts on a remote host |
 | DiscoverServices| Used to discover all systems (of predefined types) running as user accounts on a windows system |
