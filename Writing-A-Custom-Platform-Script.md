@@ -15,6 +15,8 @@ A script does not need to support all of the operations. Typically, a script tha
 * `DiscoverServices` - Get a list of predefined Windows systems (ie. Windows Services, Scheduled Tasks, IIS application pools, COM+ applications) running as user accounts on a given Windows asset.
 * `DisableAccount` – Disable the specified account on an asset
 * `EnableAccount` – Enable the specified account on an asset.
+* `DemoteAccount` – Demote the specified account on an asset
+* `ElevateAccount` – Elevate the specified account on an asset.
 * `ChangeSshKey` – Configure or replace an authorized key for a given account on an asset.
 * `CheckSshKey` – Check if a given SSH key is configured in a user account's authorized key file on an asset. Note that this operation typically verifies the configuration, but does not attempt to authenticate the key.
 * `DiscoverAuthorizedKeys` – Report all the authorized keys configured for a specified account on an asset.    
@@ -72,6 +74,7 @@ In addition to these reserved parameters, any number of custom parameters can al
 `ObjectSid` | `String` | The SID of the account being manipulated, if the account is a domain account.  
 `OldSshKey` | `String` | The SSH key to be removed by the `ChangeSshKey` or `RemoveAuthorizedKey` operation, or verified by the `CheckSshKey` operation, for the user specified in `AccountUserName`.  
 `Port` | `Integer` | The port to connect to on the remote host.
+`PrivilegeGroupMembership` | `Array` | The list of group names the `AccountUserName` will either be elevated into or demoted from. Can be used together or independently with `EnableAccount` and `DisableAccount`.
 `PrivilegedUser` | `String` | The name of the privileged 'account', which is used to elevate privileges, but cannot be used to login directly, e.g. 'enable' on cisco platforms, 'expert' on Checkpoint platforms.
 `RestartService` | `Boolean` | Whether to restart updated systems after changing the password as part of the UpdateDependentSystem operation.
 `ServiceDiscoveryQuery` | `Object` | The filters for the `DiscoverServices` operation that limit the data returned. For more details about the expected structure of this object, see [WriteDiscoveredService](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/WriteDiscoveredService)
