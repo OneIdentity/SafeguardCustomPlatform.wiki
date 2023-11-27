@@ -10,6 +10,12 @@ AccountHasLoginApprovalsEnabled|Unable to continue with task as Login Approvals 
 AccountLocked|Password cannot be changed because account {0} is currently locked.|{0} = Name of account
 AccountLoginFailed|Unable to log in to the asset using account {0}.|{0} = Account Name
 AccountLoginFailedWithReason|Unable to log in to the asset using account {0} with error {1}.|{0} = Account Name, {1} = Server failure message
+AccountMembershipDemoted|Demoted account {0} from group {1}.|{0} = Name of account, {1} = Name of group
+AccountMembershipDemoteFailed|Failed demoting account {0} from group {1}.|{0} = Name of account, {1} = Name of group
+AccountMembershipDemoteFailedWithReason|Failed demoting account {0}: {1}|{0} = Name of account, {1} = Reason
+AccountMembershipElevated|Elevated account {0} into group {1}.|{0} = Name of account, {1} = Name of group
+AccountMembershipElevateFailed|Failed elevating account {0} into group {1}.||{0} = Name of account, {1} = Name of group
+AccountMembershipElevateFailedWithReason|Failed elevating account {0}: {1}|{0} = Name of account, {1} = Reason
 AccountModeDisableFailed|Failed suspending account {0}.|{0} = Name of account
 AccountModeDisableFailedWithReason|Failed suspending account {0}: {1}|{0} = Name of account, {1} = Reason
 AccountModeEnableFailed|Failed restoring account {0}.|{0} = Name of account
@@ -84,6 +90,7 @@ ConnectLocalHostForbidden|Connection to local address: {0} forbidden for asset: 
 ConnectWinUserNamedPipe|Connecting to Server {0} using Named Pipe connection as Windows/AD user {1}.|{0} = Server Name, {1} = Name of account
 ConnectWinUserTcpip|Connecting to Server {0} using TCP/IP connection as Windows/AD user {1}.|{0} = Server Name, {1} = Name of account
 CurrentAndNewPasswordsAreIdentical|Unable to change password for account {0}, the new password is identical to the current password.|{0} = Account Name
+DemotingAccount|Demoting account {0} from group {1}.|{0} = Name of account, {1} = Name of group
 DeviceTempUnavailable|Configuration changes cannot be made on asset {0} because it is temporarily unavailable.|{0} = Asset Name
 DisableKeyAuth|Disabling SSH key authentication for account {0}.|{0} = Name of account 
 DisableKeyAuthFail|Failed to disable SSH key authentication for account {0} in path {1}.|{0} = Account name, {1} = Authorized keys path
@@ -129,6 +136,8 @@ DiscoverSshKeysFail|Discovery of SSH keys failed for account {0} on asset {1}.|{
 DiscoverSshKeysFailWithError|Discovery of SSH keys failed for account {0} on asset {1} with error {2}.|{0} = Account name, {1} = asset name, {2} = error message
 DiscoverSshKeysSuccess|Discovery of SSH keys for account {0} on asset {1} succeeded.|{0} = Account name, {1} = asset name
 DuplicateLogin|Unable to login as user {0} because the account is currently in use|{0} = Username
+ElevateAccountFail|Failed to elevate group membership for account {0}.|{0} = Name of account
+ElevatingAccount|Elevating account {0} into group {1}.|{0} = Name of account, {1} = Name of group
 EmptyVariable|A value is required for variable {0} on this platform.|{0} = Name of variable
 EnableAccountFail|Failed to enable password authentication for account {0}.|{0} = Name of account
 EnablingAccount|Restoring account {0}.|{0} = Name of account
@@ -142,6 +151,7 @@ FuncAccountCannotResolve|Unable to resolve account name {0} to the canonical for
 FuncAccountLoginFailed|Unable to log in to the asset using service account {0}.|{0} = Service account name
 FuncAccountLoginFailedWithReason|Unable to log in to the asset using service account {0} with error {1}|{0} = Service account name,  {1} = Server failure message
 FuncAccountPasswordExpired|Service account password has expired.|
+GroupNotFound|Group {0} not found.|{0} = Group Name
 HostKeyFileMissing|The specified host key file does not exist.|
 HostKeyFileRequired|SSH host key file is required to connect.|
 HostKeyMatch|The host key matches the host key configured on the asset {0}.|{0} = Name of asset
