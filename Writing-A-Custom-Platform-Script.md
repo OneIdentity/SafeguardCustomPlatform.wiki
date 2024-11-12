@@ -66,6 +66,10 @@ In addition to these reserved parameters, any number of custom parameters can al
 `FuncUserDomain` | `String` | The domain of the service account. Including this parameter signals to Safeguard to display the Directory Account authentication type in the Asset connection dialog. 
 `FuncUserNetBiosName` | `String` | The Netbios name for the domain of the service account. 
 `HostKey` | `String` | Expected public SSH key of the remote host used. Required for SSH platforms if CheckHostKey is true.
+`HttpProxyPort` | `Integer` | The port to connect to on the proxy server.
+`HttpProxyPassword` | `Secret` | The password required for authentication when connecting to the proxy server.
+`HttpProxyUri` | `String` | The URI of the proxy server.
+`HttpProxyUserName` | `String` | The username required for authentication when connecting to the proxy server.
 `NetBiosname` | `String` |  Netbios name for the domain of the account being manipulated.
 `NewPassword` | `Secret` | The new password to be given to the account specified in `AccountUserName` for the `ChangePassword` operation.  
 `NewSshKey` | `String` | The public key to be configured in the selected account's authorized key file for the `ChangeSshKey` operation.  
