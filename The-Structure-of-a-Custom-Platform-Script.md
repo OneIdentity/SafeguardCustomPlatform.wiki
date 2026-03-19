@@ -37,17 +37,19 @@ Safeguard currently supports a number of operation types. Each type is optional 
 | CheckPassword | Check that the password provided for the named account is valid. This operation should result in one of three outcomes: The operation succeeded and the password is correct; or the operation succeeded and the password is incorrect; or the operation failed so we could not establish whether the password is correct. |
 | ChangePassword | Change the password for the given account. |
 | DiscoverSshHostKey | If the script relies on SSH to communicate with the remote system, Safeguard will use this operation to obtain and verify the host key of the remote system when connecting for the first time. When using SSH, Safeguard requires that you provide this operation. |
-| ChangeSshKey | This operation is used to add or replace a user's authorized key when that user is using SSH key authentication |
-| RemoveAuthorizedKey| This operation is used to remove a user's authorized key when that user is using SSH key authentication |
-| DiscoverAuthorizedKeys | User to discover all the authorized keys configured for a user account |
-| EnableAccount | Used to enable a user account |
-| DisableAccount | Used to disable a user account |
-| ElevateAccount | Used to elevate a user account |
-| DemoteAccount | Used to demote a user account |
-| CheckSshKey| Used to check whether an authorized key is configured for a user account |
-| DiscoverAccounts | Used to discover all user accounts on a remote host |
-| DiscoverServices| Used to discover all systems (of predefined types) running as user accounts on a windows system |
-| UpdateDependentSystem| Used to update the password for all systems running on a windows host as a selected user account |
+| ChangeSshKey | This operation is used to add or replace a user's authorized key when that user is using SSH key authentication. |
+| RemoveAuthorizedKey| This operation is used to remove a user's authorized key when that user is using SSH key authentication. |
+| DiscoverAuthorizedKeys | User to discover all the authorized keys configured for a user account. |
+| EnableAccount | Used to enable a user account. |
+| DisableAccount | Used to disable a user account. |
+| ElevateAccount | Used to elevate a user account. |
+| DemoteAccount | Used to demote a user account. |
+| CheckSshKey| Used to check whether an authorized key is configured for a user account. |
+| DiscoverAccounts | Used to discover all user accounts on a remote host. |
+| DiscoverServices| Used to discover all systems (of predefined types) running as user accounts on a windows system. |
+| UpdateDependentSystem| Used to update the password for all systems running on a windows host as a selected user account. |
+| CheckApiKey | Gives the script all of the current API key information, including the secret value, allowing the script to perform any kind of check and comparison against the target system that it deems necessary. |
+| ChangeApiKey | Gives the script all of the current API key information, including the secret value which was set in Safeguard, allowing it to be pushed to the target system. |
 
 Safeguard will automatically determine the operations supported by your script, determined by their presence in your script. Every operation type you include has the same format in the script:
 
