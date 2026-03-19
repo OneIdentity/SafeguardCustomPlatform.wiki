@@ -21,7 +21,9 @@ A script does not need to support all of the operations. Typically, a script tha
 * `CheckSshKey` – Check if a given SSH key is configured in a user account's authorized key file on an asset. Note that this operation typically verifies the configuration, but does not attempt to authenticate the key.
 * `DiscoverAuthorizedKeys` – Report all the authorized keys configured for a specified account on an asset.    
 * `UpdateDependentSystem` - Update the password for all systems running on a asset as a given user account. For Winodws only, this operation can update all the predefined Windows systems (ie Windows services, Scheduled Tasks, IIS application pools, COM+ applications). For a platforms that supports Custom Dependencies, then a custom command can be used to perform any custom updates required.
-* `RemoveAuthorizedKey` - Remove an authorized key for a specified account on an asset.    
+* `RemoveAuthorizedKey` - Remove an authorized key for a specified account on an asset.
+* `CheckApiKey` - Gives the script all of the current API key information, including the secret value, allowing the script to perform any kind of check and comparison against the target system that it deems necessary.
+* `ChangeApiKey` - Gives the script all of the current API key information, including the secret value which was set in Safeguard, allowing it to be pushed to the target system.
 
 Within the script, each operation defines what information it expects by defining an array of parameters. The parameter definition includes:
 
@@ -48,12 +50,18 @@ In addition to these reserved parameters, any number of custom parameters can al
 `AccountPassword` | `Secret` | The current password of the account being manipulated.
 `AccountUserName` | `String` | The account name for the account being manipulated.
 `Address` | `String` | The address of the remote host. This must be supported for custom platforms.
+`ApiKeyId` | `String` | For use with the `CheckApiKey` and `ChangeApiKey` operations. A Safeguard specific unique identifier of the API Key object in Safeguard. Multiple API Keys can be stored for a single account, each with a unique key Id.
+`ApiKeyName` | `String` | For use with the `CheckApiKey` and `ChangeApiKey` operations. The name given to an individual API Key within Safeguard. Multiple API Keys can be stored for a single account, each with their own friendly name.
+`ApplicationName` | `String` | For use with the `CheckApiKey` and `ChangeApiKey` operations. Is populated with the account name from Safeguard.
 `AssetName` | `String` | The name of the asset, or remote host, which holds the account(s). This is largely used in messages to report status or errors.
 `ChangeComPlus` | `Boolean` | Whether to update Com+ applications on a windows asset as part of the UpdateDependentSystem operation.
 `ChangeIis` | `Boolean` | Whether to update IIS application pools on a windows asset as part of the UpdateDependentSystem operation.
 `ChangeService` | `Boolean` | Whether to update windows services on a windows asset as part of the UpdateDependentSystem operation.
 `ChangeTask` | `Boolean` | Whether to update scheduled tasks on a windows asset as part of the UpdateDependentSystem operation.
 `CheckHostKey` | `Boolean` | Whether to validate the SSH host key on connection.
+`ClientId` | `String` | For use with the `CheckApiKey` and `ChangeApiKey` operations. The unique identifier of the App Registration, or other object type in the target system, for which the API Key belongs to.
+`ClientSecret` | `String` | For use with the `CheckApiKey` and `ChangeApiKey` operations. The secret value of the API Key to be stored in the target system.
+`ClientSecretId` | `String` | For use with the `CheckApiKey` and `ChangeApiKey` operations. The unique identifier of the individual API Key on the target system, for which the API Key belongs to.
 `DelegationPrefix` | `String` | The delegation prefix to use for privilege elevation, for example, `sudo`.
 `DependentPassword` | `Secret` | The new password to set for dependent systems in the UpdateDependentSystem operation.
 `DependentUsername` | `String` | The account name to target when updating dependent systems in the UpdateDependentSystem operation.
@@ -70,6 +78,7 @@ In addition to these reserved parameters, any number of custom parameters can al
 `HttpProxyPassword` | `Secret` | The password required for authentication when connecting to the proxy server.
 `HttpProxyUri` | `String` | The URI of the proxy server.
 `HttpProxyUserName` | `String` | The username required for authentication when connecting to the proxy server.
+`KeyLifetime` | `Integer` | For use with the `CheckApiKey` and `ChangeApiKey` operations. The time, in days, for which the API Key should be valid for.
 `NetBiosname` | `String` |  Netbios name for the domain of the account being manipulated.
 `NewPassword` | `Secret` | The new password to be given to the account specified in `AccountUserName` for the `ChangePassword` operation.  
 `NewSshKey` | `String` | The public key to be configured in the selected account's authorized key file for the `ChangeSshKey` operation.  
