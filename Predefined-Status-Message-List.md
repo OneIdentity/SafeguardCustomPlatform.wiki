@@ -204,7 +204,7 @@ MethodNotPermitted|User: {0} cannot be updated on asset: {1}.|{0} = Name of acco
 MismatchAwsAccount|The service user credentials do not have access to the selected AWS account: {0}. The AWS account must match one of the available account aliases: {1}.|{0} = AWS account name , {1} = AWS account alias list
 MismatchedAlgorithm|The client and server could not agree on a common {0} algorithm. Algorithms enabled on the client: {2}. Algorithms supported on the client: {1}. |{0}= algorithm type, {1} = enabled algorithm list, {2} = supported algorithm list
 MismatchedHostKey|The server's host key on asset {0} ({1}) does not match the host key configured for the asset ({2}).|{0}= Asset name, {1} = fingerprint, {3} = fingerprint
-MismatchServiceAccountThe credentials do not match the service user name: {0}.|{0} = Account name
+MismatchServiceAccount|The credentials do not match the service user name: {0}.|{0} = Account name
 MismatchUsernameCase|Account {0} was not found on this asset, but one or more accounts were found with mismatched case:{1}.|{0} = Name of account, {1} = Name of account(s)
 MoreDataAvailable|Search timed out and no accounts were returned.|
 NetworkScanningProgress|Network scanner has discovered {0} assets so far.|{0} = Assets found
