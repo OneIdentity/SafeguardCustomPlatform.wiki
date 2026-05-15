@@ -172,7 +172,7 @@ InvalidDependentUsername||Invalid username provided for account {0}{0} = Name of
 InvalidEnablePassword||The enable account password is invalid
 InvalidFuncPassword||Invalid service account password provided.
 InvalidFuncUserDomain||Invalid user domain provided for account {0}{0} = service account name
-InvalidFuncUserNameInvalid service account name {0}.|{0} = service account Name
+InvalidFuncUserName|Invalid service account name {0}.|{0} = service account Name
 InvalidFuncUserNetBiosName|Invalid Net Bios provided for account {0}|{0} = service account name
 InvalidHostName|Unable to resolve address: {0} |{0} = Address
 InvalidKeyCred|The private key cannot be used to authenticate the service account because it is invalid: {0}.|{0} = error
