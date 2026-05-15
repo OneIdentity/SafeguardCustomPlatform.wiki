@@ -161,20 +161,20 @@ InstallingSshKey|Installing SSH key.|
 InsufficientDelegationPrivileges|Insufficient permission to run the delegation command {0}.|{0} = Delegation command
 InsufficientPrivilegesAccessPassword|Insufficient privileges to access the password information.|
 InsufficientPrivilegesChangePassword|Insufficient permission to change password.
-InsufficientPrivilegesRequest||Insufficient privileges to perform request.
-InsufficientPrivilegesSshKey||Insufficient permission to install SSH key.
-InsufficientPrivilegesToAccess||Insufficient privileges to access {0}.{0} = Name of file or resource
-InsufficientPrivLevel||Current privilege level:'{0}' does not provide access to view and update configuration on asset {1}.{0} = Privilege level, {1} = Asset Name
-InvalidAccountPassword||Invalid account password provided.
-InvalidAccountUserName||Invalid account name {0}.{0} = Account Name
-InvalidDependentPassword||Invalid password provided for account {0}{0} = Name of account
-InvalidDependentUsername||Invalid username provided for account {0}{0} = Name of account
-InvalidEnablePassword||The enable account password is invalid
-InvalidFuncPassword||Invalid service account password provided.
-InvalidFuncUserDomain||Invalid user domain provided for account {0}{0} = service account name
+InsufficientPrivilegesRequest|Insufficient privileges to perform request.|
+InsufficientPrivilegesSshKey|Insufficient permission to install SSH key.|
+InsufficientPrivilegesToAccess|Insufficient privileges to access {0}.|{0} = Name of file or resource
+InsufficientPrivLevel|Current privilege level:'{0}' does not provide access to view and update configuration on asset {1}.\{0} = Privilege level, {1} = Asset Name
+InvalidAccountPassword|Invalid account password provided.|
+InvalidAccountUserName|Invalid account name {0}.|{0} = Account Name
+InvalidDependentPassword|Invalid password provided for account {0}|{0} = Name of account
+InvalidDependentUsername|Invalid username provided for account {0}|{0} = Name of account
+InvalidEnablePassword|The enable account password is invalid|
+InvalidFuncPassword|Invalid service account password provided.|
+InvalidFuncUserDomain|Invalid user domain provided for account {0}|{0} = service account name
 InvalidFuncUserName|Invalid service account name {0}.|{0} = service account Name
 InvalidFuncUserNetBiosName|Invalid Net Bios provided for account {0}|{0} = service account name
-InvalidHostName|Unable to resolve address: {0} |{0} = Address
+InvalidHostName|Unable to resolve address: {0}|{0} = Address
 InvalidKeyCred|The private key cannot be used to authenticate the service account because it is invalid: {0}.|{0} = error
 InvalidNetBiosName|Invalid Net Bios provided for account {0}|{0} = Name of account
 InvalidNewPassword|Invalid new password for account provided.|
