@@ -1,7 +1,3 @@
-* [Wiki Home](Home)
-  * [The Structure of a Custom Platform Script](The-Structure-of-a-Custom-Platform-Script)
-  * [Writing a Custom Platform Script](Writing-A-Custom-Platform-Script)
-  * [Variable Reference](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Variables)
-  * [Command Reference](Command-Reference)
-  * [Predefined Status Message List](https://github.com/OneIdentity/SafeguardCustomPlatform/wiki/Predefined-Status-Message-List)
-* [Sample Scripts](https://github.com/OneIdentity/SafeguardCustomPlatform/blob/master/SampleScripts)
+### [📚 Documentation has moved →](https://github.com/OneIdentity/SafeguardCustomPlatform/tree/main/docs)
+
+This wiki is no longer maintained.
